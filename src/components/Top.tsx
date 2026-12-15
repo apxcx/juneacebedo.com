@@ -11,7 +11,7 @@ export function Hero({onBook}:{onBook:P}){
     <div className="hero-photo"/><div className="hero-shade"/><img className="hero-subject" src="/assets/june-cutout.webp" alt="Dr. June Acebedo"/>
     <div className="hero-inner">
       <div className="hero-copy">
-        <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}>Overcome self-doubt. Be the hero of your life.</motion.h1>
+        <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}><span>Overcome self-doubt.</span><span>Be the hero of your life.</span></motion.h1>
         <motion.p initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>Dr. June Acebedo — NLP Master Trainer &amp; Master Coach</motion.p>
         <motion.button className="btn white" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.35}} onClick={()=>onBook({kind:'clarity'})}>Book clarity session</motion.button>
       </div>

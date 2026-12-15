@@ -486,3 +486,9 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .hero h1{max-width:600px;font-size:clamp(36px,4.7vw,74px)}
   .hero-card{width:300px}
 }
+
+/* headline: two lines */
+@media(min-width:901px){
+  .hero h1{max-width:560px;font-size:clamp(32px,3.6vw,54px);line-height:1.05}
+  .hero h1 span{display:block;white-space:nowrap}
+}
