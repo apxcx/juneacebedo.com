@@ -74,7 +74,7 @@ export function StoryBlock(){
   return <section className="story" id="about">
     <Reveal><h2>Do you have a hunger to<br/>increase the quality of your life?</h2></Reveal>
     <div className="story-split">
-      <div className="story-card"><img src="/assets/p2c-2.jpg" alt="Dr. June Acebedo coaching a group"/></div>
+      <div className="story-card"><img src="/assets/june-suit.jpg" alt="Dr. June Acebedo"/></div>
       <Reveal className="story-copy"><p>I wasn’t always the man on stage with answers. Before I found the tools that changed my life, I was stuck in cycles of self-doubt and fears I couldn’t explain. Everything shifted when I discovered Neuro-Linguistic Programming, Time Line Therapy®, and Hypnotherapy.</p><a className="btn ghost" href="https://juneacebedo.com/about-me/" target="_blank" rel="noreferrer">Read full story</a></Reveal>
     </div>
     <div className="tabs">
