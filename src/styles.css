@@ -463,3 +463,11 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .hero-card-img{height:84px;padding:10px}
   .hero-card-img span{font-size:15px}
 }
+
+/* hero radius fix */
+.hero{border-radius:18px;overflow:hidden;isolation:isolate;margin-top:81px}
+.hero>*{pointer-events:none}
+.hero .hero-inner>*{pointer-events:auto}
+@media(max-width:900px){.hero{border-radius:16px}}
+@media(max-width:900px){.hero{margin-top:76px}}
+@media(max-width:900px){.hero{height:calc(100svh - 170px);min-height:600px}}
