@@ -8,7 +8,7 @@ type P=(m:ModalState)=>void;
 
 export function Hero({onBook}:{onBook:P}){
   return <section className="hero" id="top">
-    <div className="hero-photo"/><div className="hero-shade"/><div className="hero-portrait" role="img" aria-label="Dr. June Acebedo"/>
+    <div className="hero-photo"/><div className="hero-shade"/><img className="hero-subject" src="/assets/june-cutout.webp" alt="Dr. June Acebedo"/>
     <div className="hero-inner">
       <div className="hero-copy">
         <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}>Overcome self-doubt.<br/>Be the hero of your life.</motion.h1>

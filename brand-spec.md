@@ -15,3 +15,4 @@ Notes: Many official "photos" are promotional posters. The portrait is low-resol
 - june-headshot.jpg (490x660 head crop) — hero inset (small).
 - june-smile.jpg (400x400 supplied smiling polo headshot) — small placements only (insights thumbnail); low resolution.
 - june-coach.jpg (654x690 crop from owner-supplied coaching-advice graphic) — portrait banner, authority band, Coaching advice section.
+- june-cutout.webp (background removed from owner-supplied coaching graphic photo) — hero subject. hero-bg.jpg = blurred event photo for hero backdrop.
