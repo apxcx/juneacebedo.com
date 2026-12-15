@@ -83,3 +83,24 @@ export function StoryBlock(){
     </div>
   </section>;
 }
+
+import {Target, Brain, CalendarDays} from 'lucide-react';
+export function CoachingAdvice({onBook}:{onBook:()=>void}){
+  const pts=[
+    {icon:<Target size={30}/>,h:'Coaching isn’t just about solving problems. It’s about transforming the person behind them.'},
+    {icon:<Brain size={30}/>,h:'The right coaching helps you unlock clarity, shift your mindset, and create lasting change from the inside out.'},
+    {icon:<CalendarDays size={30}/>,h:'Ready to invest in you?',link:true},
+  ];
+  return <section className="advice">
+    <div className="advice-top">
+      <Reveal className="advice-copy">
+        <span className="eyebrow blue">COACHING ADVICE FROM DR. JUNE ACEBEDO</span>
+        <h2>You don’t rise to your goals.<br/><span className="hl">You grow to become <em>someone</em> who can achieve them.</span></h2>
+        <p>Invest in your mindset.<br/>Everything else will follow from who you choose to be.</p>
+      </Reveal>
+      <div className="advice-photo"><img src="/assets/june-coach.jpg" alt="Dr. June Acebedo"/><span className="advice-badge"><b>DR. JUNE ACEBEDO</b>First Filipino NLP Master Trainer<br/>Master Coach</span></div>
+    </div>
+    <div className="advice-band">{pts.map((p,i)=><div className="advice-pt" key={i}><span className="advice-ic">{p.icon}</span>{p.link?<button onClick={onBook}><b>{p.h}</b> Book your discovery call today.</button>:<p>{p.h}</p>}</div>)}</div>
+    <p className="advice-foot"><b>Change the root, change your life.</b><i>Deep change. Lasting freedom.</i></p>
+  </section>;
+}

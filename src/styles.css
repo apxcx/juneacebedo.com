@@ -310,7 +310,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .story-card img{object-position:center 20%}
 .story-copy .btn{text-decoration:none}
 .auth-photo{background-size:auto 92%;background-position:50% 10%;background-repeat:no-repeat}
-.pb-photo{background:url('/assets/june-suit.jpg') 92% 8%/auto 108% no-repeat,linear-gradient(90deg,#05080d,#0b1b3a)}
+.pb-photo{background:url('/assets/june-coach.jpg') 96% 10%/auto 100% no-repeat,linear-gradient(90deg,#05080d,#0b1b3a)}
 .pb-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07295ae0 30%,#1e70ea55 70%,transparent)}
 .pb-copy{z-index:1}
 .hero-card{z-index:3}
@@ -321,7 +321,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .hero-shade{display:none}
 .hero-portrait{position:absolute;right:7%;top:14%;width:250px;height:310px;border-radius:22px;background:url('/assets/june-headshot.jpg') center 12%/cover;border:1px solid #ffffff33;box-shadow:0 30px 60px #000a;z-index:2}
 .hero-inner{position:relative;z-index:3}
-.auth-photo{background:url('/assets/june-suit.jpg') center 6%/cover;background-color:#eef3ff}
+.auth-photo{background:url('/assets/june-coach.jpg') 60% 4%/cover;background-color:#eef3ff}
 @media(max-width:900px){.hero-portrait{width:190px;height:230px;right:22px;top:96px;opacity:.9}
 .hero-photo{opacity:1}.hero-shade{display:none}}
 @media(max-width:620px){.hero-portrait{width:140px;height:170px;top:86px}}
@@ -337,3 +337,25 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(max-width:900px){.pb-photo{background-position:50% 10%;background-size:auto 100%}.pb-copy{align-items:flex-start}.pb-copy h2{max-width:420px}}
 .story-card img{object-position:center 8%}
 .ins-feat-img{background-position:center 25%}
+
+/* coaching advice */
+.advice{background:#fff;padding:110px 64px 90px}
+.advice-top{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.advice-copy h2{font-size:clamp(36px,4.6vw,64px);letter-spacing:-.04em;line-height:1.04}
+.advice-copy h2 .hl{color:var(--blue)}
+.advice-copy h2 em{font-style:italic;font-family:Georgia,serif;font-weight:600}
+.advice-copy p{font-size:18px;color:var(--text);margin-top:24px;line-height:1.6}
+.advice-photo{position:relative;border-radius:28px;overflow:hidden;height:540px;background:#e9eef6}
+.advice-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 0}
+.advice-badge{position:absolute;right:22px;bottom:22px;width:180px;height:180px;border-radius:50%;background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;font-size:13px;line-height:1.3;border:2px solid #fff;padding:14px}
+.advice-badge b{font-size:15px;letter-spacing:.02em}
+.advice-band{background:var(--blue);color:#fff;border-radius:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;padding:36px 10px}
+.advice-pt{display:flex;gap:20px;align-items:center;padding:10px 32px;border-left:1px solid #ffffff40}
+.advice-pt:first-child{border-left:0}
+.advice-ic{flex:none;width:76px;height:76px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center}
+.advice-pt p{font-size:16px;line-height:1.45;font-weight:500}
+.advice-pt button{background:none;border:0;color:#fff;text-align:left;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.35;padding:0}
+.advice-pt button:hover{text-decoration:underline;text-underline-offset:4px}
+.advice-foot{margin-top:34px;text-align:center;font-size:16px;color:var(--blue);letter-spacing:.08em;text-transform:uppercase;display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.advice-foot i{font-style:normal;color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0}
+@media(max-width:900px){.advice{padding:80px 24px 70px}.advice-top{grid-template-columns:1fr;gap:30px}.advice-photo{height:420px}.advice-band{grid-template-columns:1fr;padding:10px 6px}.advice-pt{border-left:0;border-top:1px solid #ffffff40;padding:22px 18px}.advice-pt:first-child{border-top:0}.advice-badge{width:140px;height:140px;font-size:11px}.advice-badge b{font-size:12px}}

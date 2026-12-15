@@ -1,7 +1,7 @@
 import {useState} from 'react';
 import {AnimatePresence} from 'framer-motion';
 import Nav from './components/Nav';
-import {Hero, FeaturedCarousel, PortraitBanner, PillarSplit, AuthorityBlue, StoryBlock} from './components/Top';
+import {Hero, FeaturedCarousel, PortraitBanner, PillarSplit, AuthorityBlue, StoryBlock, CoachingAdvice} from './components/Top';
 import {Results, EventBanner, Coaching, Catalog, Insights, FinalCta, Footer} from './components/Bottom';
 import {Modal, type ModalState} from './components/ui';
 import {CalendarDays} from 'lucide-react';
@@ -15,6 +15,7 @@ export default function App(){
       <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>
       <PortraitBanner/>
       <PillarSplit/>
+      <CoachingAdvice onBook={()=>setModal({kind:'clarity'})}/>
       <AuthorityBlue/>
       <StoryBlock/>
       <Results/>

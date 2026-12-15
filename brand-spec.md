@@ -14,3 +14,4 @@ Notes: Many official "photos" are promotional posters. The portrait is low-resol
 - june-suit.jpg (1050x1290 crop of supplied 1050x1500 studio portrait; watermark area cropped off) — hero inset, portrait banner, authority band, story card.
 - june-headshot.jpg (490x660 head crop) — hero inset (small).
 - june-smile.jpg (400x400 supplied smiling polo headshot) — small placements only (insights thumbnail); low resolution.
+- june-coach.jpg (654x690 crop from owner-supplied coaching-advice graphic) — portrait banner, authority band, Coaching advice section.
