@@ -476,3 +476,6 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .nav,.nav--solid{border-bottom:0}
 @media(min-width:901px){.hero{margin-top:96px}}
 @media(max-width:900px){.hero{margin-top:86px}}
+@media(min-width:901px){.hero{margin-top:84px;height:min(calc(100vh - 100px),800px)}}
+@media(max-width:900px){.hero{margin-top:80px}}
+.hero-subject{height:89%}
