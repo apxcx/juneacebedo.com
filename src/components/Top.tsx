@@ -11,14 +11,13 @@ export function Hero({onBook}:{onBook:P}){
     <div className="hero-photo"/><div className="hero-shade"/><img className="hero-subject" src="/assets/june-cutout.webp" alt="Dr. June Acebedo"/>
     <div className="hero-inner">
       <div className="hero-copy">
-        <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}>Overcome self-doubt.<br/>Be the hero of your life.</motion.h1>
-        <motion.p initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>Dr. June Acebedo — NLP Master Trainer, Master Coach, and one of the leaders in personal transformation.</motion.p>
-        <motion.button className="btn white" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.35}} onClick={()=>onBook({kind:'clarity'})}>Book a clarity session</motion.button>
+        <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}>Overcome self-doubt. Be the hero of your life.</motion.h1>
+        <motion.p initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>Dr. June Acebedo — NLP Master Trainer &amp; Master Coach</motion.p>
+        <motion.button className="btn white" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.35}} onClick={()=>onBook({kind:'clarity'})}>Book clarity session</motion.button>
       </div>
       <motion.a className="hero-card" href="#events" onClick={e=>{e.preventDefault();scrollToId('events')}} initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{delay:.45}}>
-        <span className="hero-card-label">{heroCard.label}</span>
-        <div className="hero-card-img" style={{backgroundImage:`url(${heroCard.image})`}}><span>{heroCard.title}</span></div>
-        <div className="hero-card-foot"><b>{heroCard.sub}</b><ArrowUpRight size={18}/></div>
+        <span className="hero-card-label"><i/>NEXT EVENT</span>
+        <div className="hero-card-img" style={{backgroundImage:`url(${heroCard.image})`}}><span>{heroCard.title}</span><em>{heroCard.sub}</em></div>
       </motion.a>
     </div>
   </section>;
