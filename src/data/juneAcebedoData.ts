@@ -1,37 +1,74 @@
 export const bookingUrl = 'https://calendly.com/jqacebedo/60min';
-export const credentials = [
-  ['ABNLP','Certified Neuro-Linguistic Master Trainer'],
-  ['Time Line Therapy® Association','Certified Time Line Therapy® Master Coach & Trainer'],
-  ['American Board of Hypnotherapy','Certified Hypnotherapy Master Coach & Trainer'],
-  ['Coaching Division of the ABNLP','Certified Master Coach & Trainer'],
+export const officialUrl = 'https://juneacebedo.com/';
+
+export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/p2c-1.jpg'};
+
+export const featured = [
+  {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/p2c-2.jpg', cta:'One-on-One Performance Coaching'},
+  {title:'POWER2CHANGE SEMINAR', sub:'A 2-day live experience', image:'/assets/p2c-1.jpg', cta:'Power2Change Seminar'},
+  {title:'NLP PRACTITIONER CERTIFICATION', sub:'Build the mental toolkit', image:'/assets/hypno-2.jpg', cta:'NLP Practitioner Certification'},
+  {title:'3-IN-1 MASTER PRACTITIONER', sub:'TLT®, Hypnosis & NLP Coaching', image:'/assets/stage-1.jpg', cta:'3-in-1 Practitioner Certification'},
+  {title:'MIND UNLOCKED CONSULTANCY', sub:'NLP training for organizations', image:'/assets/stage-2.jpg', cta:'Mind Unlocked Training & Consultancy'},
 ];
-export const pains = [
-  {title:'Self-doubt',text:'You second-guess decisions you’ve made a hundred times before.'},
-  {title:'Fears you can’t explain',text:'Anxiety and hesitation show up without a clear beginning or end.'},
-  {title:'Pretending to be okay',text:'You’re functioning on the outside while feeling stuck inside.'},
-  {title:'Old stories you keep repeating',text:'Past pain keeps shaping choices you thought you’d moved past.'},
-];
+
 export const pillars = [
-  {n:'01', title:'One-on-One Performance Coaching', text:'Personalized breakthroughs to help you release limiting beliefs and move toward your career and personal goals.'},
-  {n:'02', title:'Power2Change Seminar', text:'A high-energy two-day live experience designed to create a lasting shift in the way you think.'},
-  {n:'03', title:'NLP Practitioner & 3-in-1 Certification', text:'World-class mental tools across NLP, Time Line Therapy®, Hypnosis and NLP Coaching.'},
-  {n:'04', title:'Master Practitioner & Corporate Consultancy', text:'Advanced practitioner training plus Mind Unlocked NLP Training and Consultancy for organizations.'},
+  {name:'Mindset', text:'Replace self-doubt and limiting beliefs with a clearer, calmer way of thinking.', image:'/assets/stage-2.jpg'},
+  {name:'Self-Mastery', text:'Learn to recognize your own patterns and steer your emotions with intention.', image:'/assets/portrait.jpg'},
+  {name:'Leadership', text:'Lead with confidence when the pressure is on—and bring others with you.', image:'/assets/p2c-1.jpg'},
+  {name:'Career & Business', text:'Stop holding back and move toward the career and personal goals you want.', image:'/assets/hypno-2.jpg'},
+  {name:'Relationships', text:'Respond from choice rather than reaction, with the people who matter most.', image:'/assets/p2c-2.jpg'},
+  {name:'Emotional Freedom', text:'Release old emotional baggage using NLP, Time Line Therapy® and Hypnotherapy.', image:'/assets/stage-1.jpg'},
+  {name:'Fulfillment', text:'Live the life you keep saying you want, not the story you were handed.', image:'/assets/p2c-1.jpg'},
 ];
-export const programs: [string, string, string[]][] = [
-  ['One-on-One Performance Coaching','Break free from what has been holding you back and build a path to your next level.',['Identify patterns keeping you stuck','Build confidence for your personal and professional goals','Create a practical breakthrough plan']],
-  ['Power2Change Life Transformation Seminar','A 2-day live event for people ready to stop settling and create the change they need.',['Experience change with like-minded people','Challenge self-doubt and negative patterns','Leave with a renewed personal direction']],
-  ['NLP Practitioner Certification','Train in the practical mental tools that can help create change in your own life and others.',['Develop success-driven thinking','Learn core Neuro-Linguistic Programming tools','Overcome negativity and self-doubt']],
-  ['3-in-1 Practitioner Certification','Complete your toolkit with Time Line Therapy®, Hypnosis and NLP Coaching.',['Train across three transformational modalities','Build confidence in supporting others','Witness deeper client change']],
-  ['4-in-1 Master Practitioner Certification','Advance your practice across NLP, coaching, hypnotherapy and Time Line Therapy®.',['Broaden your practitioner toolkit','Work with a range of client needs','Offer multiple evidence-informed approaches']],
-  ['Mind Unlocked Training & Consultancy','NLP training and consultancy for organizations ready to unlock their people’s potential.',['World-class training for teams','Practical NLP-informed tools','Customized organizational consultation']],
+
+export const certifications = [
+  {abbr:'ABNLP', name:'American Board of Neuro-Linguistic Programming', role:'Certified NLP Master Trainer'},
+  {abbr:'TLT', name:'Time Line Therapy® Association', role:'Master Coach & Trainer'},
+  {abbr:'ABH', name:'American Board of Hypnotherapy', role:'Master Coach & Trainer'},
+  {abbr:'NLP Coach', name:'Coaching Division of the ABNLP', role:'Certified Master Coach & Trainer'},
 ];
-export const testimonials = [
-  {name:'Dr. Randi “Arbs” Ponciano',role:'Aesthetic Surgeon',image:'/assets/randi.jpg',quote:'Releasing my inner conflicts helped me improve my medical practice. This is all thanks to Dr. June Acebedo’s NLP Certification. I learned the right mental tools to overcome my inner conflicts and rise above myself. Definitely worth it!'},
-  {name:'Dr. Mayella Mercado-Montemar',role:'Obstetrician-Gynecologist',image:'/assets/mayella.jpg',quote:'Despite the trials that I faced and the tragedy I experienced in my life, Dr. June Acebedo’s NLP Certification helped me rekindle the fire in me, build courage to push forward for my children and become more empowered than before. I’m definitely better than ever!'},
-  {name:'Coach Angelica Tario',role:'Skills Coach for Digital Marketing',image:'/assets/june-hero.jpg',quote:'Dr. June Acebedo’s NLP Certification helped me overcome my anxiety and the feeling of being stuck in my life. I am now more productive and confident in all that I do.'},
+
+export const storyTabs = [
+  {key:'The Struggle', body:'Before I found the tools that changed my life, I was stuck—in cycles of self-doubt, fears I couldn’t explain, and pain that didn’t seem to have a beginning or an end. Most of all, I was stuck pretending to be okay.', image:'/assets/portrait.jpg'},
+  {key:'The Clinical Study', body:'I wanted to understand these tools on more than a personal level, so I led a clinical study to look at the psychological impact of NLP, Time Line Therapy® and Hypnotherapy on real lives.', image:'/assets/hypno-2.jpg'},
+  {key:'The Breakthrough', body:'For the first time, I felt like I had the tools to reclaim my power—to stop running from my past and instead rewrite it. I became the first Filipino NLP Master Trainer certified by the American Board of NLP.', image:'/assets/p2c-1.jpg'},
+  {key:'The Mission', body:'Now I coach Filipinos—introverts, leaders, breadwinners and dreamers—who are ready to take back control of their minds. Today, I don’t just teach change. I ignite it.', image:'/assets/stage-2.jpg'},
 ];
+
+export const stats = [
+  {value:'4x', label:'Board Certified', note:'Internationally accredited NLP & Hypnotherapy Master Trainer'},
+  {value:'60-Min', label:'Clarity Session', note:'Focused 1-on-1 breakthrough sessions with Dr. Acebedo'},
+];
+
+export const clients = [
+  {name:'Dr. Randi “Arbs” Ponciano', role:'Aesthetic Surgeon', image:'/assets/randi.jpg', quote:'Releasing my inner conflicts helped me improve my medical practice. This is all thanks to Dr. June Acebedo’s NLP Certification. I learned the right mental tools to overcome my inner conflicts and rise above myself. Definitely worth it!'},
+  {name:'Dr. Mayella Mercado-Montemar', role:'Obstetrician-Gynecologist', image:'/assets/mayella.jpg', quote:'Despite the trials that I faced and the tragedy I experienced in my life, Dr. June Acebedo’s NLP Certification helped me rekindle the fire in me, build courage to push forward for my children and become more empowered than before. I’m definitely better than ever!'},
+  {name:'Coach Angelica Tario', role:'Skills Coach for Digital Marketing', image:'/assets/angelica.jpg', quote:'Dr. June Acebedo’s NLP Certification helped me overcome my anxiety and the feeling of being stuck in my life. I am now more productive and confident in all that I do.'},
+  {name:'Power2Change Participants', role:'Power2Change seminar', image:'/assets/p2c-1.jpg', quote:'Certification graduates of Dr. June Acebedo’s programs.', isPhoto:true},
+];
+
+export const catalog = [
+  {title:'One-on-One Performance Coaching', desc:'Private 60-minute clarity and breakthrough coaching.', image:'/assets/p2c-2.jpg', tag:'Coaching'},
+  {title:'NLP Practitioner Certification', desc:'Neuro-Linguistic Programming Practitioner certification training.', image:'/assets/hypno-2.jpg', tag:'NLP Practitioner Certification'},
+  {title:'3-in-1 Practitioner Program', desc:'Time Line Therapy®, Hypnosis & NLP Coach Practitioner Certification.', image:'/assets/stage-1.jpg', tag:'3-in-1 Practitioner Certification'},
+  {title:'4-in-1 Master Practitioner', desc:'NLP, NLP Coach, Hypnotherapy & Time Line Therapy® Master Practitioner Certification.', image:'/assets/stage-2.jpg', tag:'4-in-1 Master Practitioner Certification'},
+];
+
+export const featuredArticle = {
+  title:'How NLP Helped Dr. PJ Ponciano Find Clarity In His Life',
+  excerpt:'We all want success in our life right? We always think that it might be the next idea that will take us there. But we often forget that sometimes, the idea is already inside us.',
+  image:'/assets/stage-2.jpg',
+  href:'https://juneacebedo.com/how-nlp-helped-dr-pj-ponciano-find-clarity-in-his-life/',
+};
 export const articles = [
-  ['Power2Change Life Transformation Seminar','February 15, 2023','https://juneacebedo.com/power2change-seminar/'],
-  ['How NLP Helped Dr. PJ Ponciano Find Clarity In His Life','January 3, 2023','https://juneacebedo.com/how-nlp-helped-dr-pj-ponciano-find-clarity-in-his-life/'],
-  ['How NLP Helped Dr. Mayella Overcome Tragedy','January 3, 2023','https://juneacebedo.com/how-nlp-helped-dr-mayella-overcome-tragedy/'],
+  {title:'How NLP Helped Dr. Mayella Overcome Tragedy', image:'/assets/mayella.jpg', href:'https://juneacebedo.com/how-nlp-helped-dr-mayella-overcome-tragedy/'},
+  {title:'Power2Change Life Transformation Seminar', image:'/assets/p2c-1.jpg', href:'https://juneacebedo.com/power2change-seminar/'},
+  {title:'Browse every article on the official journal', image:'/assets/stage-1.jpg', href:'https://juneacebedo.com/'},
+];
+
+export const footerCols = [
+  {head:'Programs', links:[['One-on-One Coaching','#coaching'],['Power2Change Seminar','#events']]},
+  {head:'Certifications', links:[['NLP Practitioner','#programs'],['3-in-1 Practitioner','#programs'],['4-in-1 Master Practitioner','#programs'],['Mind Unlocked Consultancy','#programs']]},
+  {head:'About Dr. June', links:[['His Story','#about'],['Client Results','#results']]},
+  {head:'Resources', links:[['Latest Insights','#blog'],['Official Site','https://juneacebedo.com/']]},
 ];
