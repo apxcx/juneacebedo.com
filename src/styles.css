@@ -471,3 +471,8 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(max-width:900px){.hero{border-radius:16px}}
 @media(max-width:900px){.hero{margin-top:76px}}
 @media(max-width:900px){.hero{height:calc(100svh - 170px);min-height:600px}}
+
+/* remove line between nav and hero */
+.nav,.nav--solid{border-bottom:0}
+@media(min-width:901px){.hero{margin-top:96px}}
+@media(max-width:900px){.hero{margin-top:86px}}
