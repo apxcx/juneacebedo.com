@@ -9,7 +9,7 @@ import {CalendarDays} from 'lucide-react';
 export default function App(){
   const [modal,setModal]=useState<ModalState>(null);
   return <>
-    <Nav onBook={()=>setModal({kind:'clarity'})}/>
+    <Nav onBook={()=>setModal({kind:'clarity'})} onInquire={name=>setModal({kind:'program',name})}/>
     <main>
       <Hero onBook={setModal}/>
       <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>

@@ -27,7 +27,7 @@ export function Hero({onBook}:{onBook:P}){
 export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
   const ref=useRef<HTMLDivElement>(null);
   const scroll=(dir:number)=>{const el=ref.current;if(!el)return;el.scrollBy({left:dir*(el.clientWidth*.55),behavior:'smooth'})};
-  return <section className="dark-section featured" id="programs">
+  return <section className="dark-section featured" id="services">
     <div className="sec-head dark"><h2>Start your transformation</h2><span className="sec-sub">Choose your next step <ArrowRight size={14}/></span><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
     <div className="f-row" ref={ref}>
       {featured.map((f,i)=><Reveal key={f.title} delay={i*.06} className="f-card"><button className="f-card-img" style={{backgroundImage:`url(${f.image})`}} onClick={()=>onInquire(f.cta)} aria-label={f.title}>

@@ -68,7 +68,7 @@ export function FinalCta({onBook}:{onBook:P}){
 }
 
 export function Footer({onBook}:{onBook:P}){
-  return <footer className="footer">
+  return <footer className="footer" id="contact">
     <div className="foot-grid">
       {footerCols.map(col=><div key={col.head}><b>{col.head}</b>{col.links.map(([l,h])=>h.startsWith('#')?<button key={l} onClick={()=>scrollToId(h.slice(1))}>{l}</button>:<a key={l} href={h} target="_blank" rel="noreferrer">{l}</a>)}</div>)}
       <div className="foot-contact">
