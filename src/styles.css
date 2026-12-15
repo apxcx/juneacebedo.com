@@ -479,3 +479,10 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(min-width:901px){.hero{margin-top:84px;height:min(calc(100vh - 100px),800px)}}
 @media(max-width:900px){.hero{margin-top:80px}}
 .hero-subject{height:89%}
+
+/* headline clear of face */
+@media(min-width:901px){
+  .hero-subject{left:61%;height:86%}
+  .hero h1{max-width:600px;font-size:clamp(36px,4.7vw,74px)}
+  .hero-card{width:300px}
+}
