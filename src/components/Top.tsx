@@ -57,11 +57,9 @@ export function PillarSplit(){
 export function AuthorityBlue(){
   const quotes=clients.filter(c=>!c.isPhoto).slice(0,3);
   const [i,setI]=useState(0);
-  const [paused,setPaused]=useState(false);
-  useEffect(()=>{if(paused)return;const t=setInterval(()=>setI(v=>(v+1)%quotes.length),8000);return ()=>clearInterval(t)},[paused,quotes.length]);
   const q=quotes[i];
   return <section className="authority">
-    <div className="auth-top" onMouseEnter={()=>setPaused(true)} onMouseLeave={()=>setPaused(false)}>
+    <div className="auth-top">
       <motion.div key={q.name+'-img'} className="auth-photo" initial={{opacity:0,scale:1.03}} animate={{opacity:1,scale:1}} transition={{duration:.6}} style={{backgroundImage:`url(${q.image})`}} role="img" aria-label={q.name}/>
       <Reveal className="auth-quote">
         <span className="eyebrow light">FROM OUR CLIENTS</span>
