@@ -6,16 +6,11 @@ import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
 type P=(m:ModalState)=>void;
 
 export function Results(){
-  const ref=useRef<HTMLDivElement>(null);
-  const scroll=(d:number)=>ref.current?.scrollBy({left:d*(ref.current.clientWidth*.6),behavior:'smooth'});
   return <section className="results" id="results">
     <div className="res-head">
-      <div className="res-title"><Reveal><h2>Training equals results</h2></Reveal><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
-      <Reveal><p>Changing the way you think changes what you’re able to do. These are real clients of Dr. Acebedo’s certification and coaching programs.</p>
+      <div className="res-title"><Reveal><h2>Training equals results</h2></Reveal></div>
+      <Reveal><p>Changing the way you think changes what you’re able to do. These are the results of Dr. Acebedo’s certification and coaching programs.</p>
         <div className="stat-row">{stats.map(s=><div className="stat" key={s.value}><strong>{s.value}</strong><b>{s.label}</b><span>{s.note}</span></div>)}</div></Reveal>
-    </div>
-    <div className="res-row" ref={ref}>
-      {clients.map((c,i)=><Reveal key={c.name} delay={i*.07} className="client"><div className="client-img" style={{backgroundImage:`url(${c.image})`}}><span>{c.name}</span></div><p>{c.quote}</p><span className="role">{c.role}</span></Reveal>)}
     </div>
   </section>;
 }

@@ -621,3 +621,4 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .authority .cert-badge{width:64px;height:64px;margin:0 auto}
   .authority .cert b{font-size:13px}.authority .cert span{font-size:12px}
 }
+.res-head .res-title{align-items:center;height:100%}
