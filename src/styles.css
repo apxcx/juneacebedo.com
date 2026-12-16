@@ -673,3 +673,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(max-width:400px){.hero h1{font-size:clamp(26px,7.4vw,44px)}}
 @media(max-width:600px){.hero-card-img span{font-size:13px;white-space:nowrap}}
 @media(min-width:901px) and (max-width:1200px){.hero-card-img span{font-size:21px}}
+/* nav aligned to content container */
+.nav{padding-left:var(--pad);padding-right:var(--pad)}
+.brand img{filter:invert(1) brightness(2);mix-blend-mode:screen}
+@media(max-width:900px){.nav{padding-left:20px;padding-right:20px}}
