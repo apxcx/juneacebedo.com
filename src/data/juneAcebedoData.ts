@@ -1,14 +1,14 @@
 export const bookingUrl = 'https://calendly.com/jqacebedo/60min';
 export const officialUrl = 'https://juneacebedo.com/';
 
-export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/p2c-1.jpg'};
+export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/placeholder-thumb.svg'};
 
 export const featured = [
-  {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/p2c-2.jpg', cta:'One-on-One Performance Coaching'},
-  {title:'POWER2CHANGE SEMINAR', sub:'A 2-day live experience', image:'/assets/p2c-1.jpg', cta:'Power2Change Seminar'},
-  {title:'NLP PRACTITIONER CERTIFICATION', sub:'Build the mental toolkit', image:'/assets/hypno-2.jpg', cta:'NLP Practitioner Certification'},
-  {title:'3-IN-1 MASTER PRACTITIONER', sub:'TLT®, Hypnosis & NLP Coaching', image:'/assets/stage-1.jpg', cta:'3-in-1 Practitioner Certification'},
-  {title:'MIND UNLOCKED CONSULTANCY', sub:'NLP training for organizations', image:'/assets/stage-2.jpg', cta:'Mind Unlocked Training & Consultancy'},
+  {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/placeholder-thumb.svg', cta:'One-on-One Performance Coaching'},
+  {title:'POWER2CHANGE SEMINAR', sub:'A 2-day live experience', image:'/assets/placeholder-thumb.svg', cta:'Power2Change Seminar'},
+  {title:'NLP PRACTITIONER CERTIFICATION', sub:'Build the mental toolkit', image:'/assets/placeholder-thumb.svg', cta:'NLP Practitioner Certification'},
+  {title:'3-IN-1 MASTER PRACTITIONER', sub:'TLT®, Hypnosis & NLP Coaching', image:'/assets/placeholder-thumb.svg', cta:'3-in-1 Practitioner Certification'},
+  {title:'MIND UNLOCKED CONSULTANCY', sub:'NLP training for organizations', image:'/assets/placeholder-thumb.svg', cta:'Mind Unlocked Training & Consultancy'},
 ];
 
 export const pillars = [
@@ -48,22 +48,22 @@ export const clients = [
 ];
 
 export const catalog = [
-  {title:'One-on-One Performance Coaching', desc:'Private 60-minute clarity and breakthrough coaching.', image:'/assets/p2c-2.jpg', tag:'Coaching'},
-  {title:'NLP Practitioner Certification', desc:'Neuro-Linguistic Programming Practitioner certification training.', image:'/assets/hypno-2.jpg', tag:'NLP Practitioner Certification'},
-  {title:'3-in-1 Practitioner Program', desc:'Time Line Therapy®, Hypnosis & NLP Coach Practitioner Certification.', image:'/assets/stage-1.jpg', tag:'3-in-1 Practitioner Certification'},
-  {title:'4-in-1 Master Practitioner', desc:'NLP, NLP Coach, Hypnotherapy & Time Line Therapy® Master Practitioner Certification.', image:'/assets/stage-2.jpg', tag:'4-in-1 Master Practitioner Certification'},
+  {title:'One-on-One Performance Coaching', desc:'Private 60-minute clarity and breakthrough coaching.', image:'/assets/placeholder.svg', tag:'Coaching'},
+  {title:'NLP Practitioner Certification', desc:'Neuro-Linguistic Programming Practitioner certification training.', image:'/assets/placeholder.svg', tag:'NLP Practitioner Certification'},
+  {title:'3-in-1 Practitioner Program', desc:'Time Line Therapy®, Hypnosis & NLP Coach Practitioner Certification.', image:'/assets/placeholder.svg', tag:'3-in-1 Practitioner Certification'},
+  {title:'4-in-1 Master Practitioner', desc:'NLP, NLP Coach, Hypnotherapy & Time Line Therapy® Master Practitioner Certification.', image:'/assets/placeholder.svg', tag:'4-in-1 Master Practitioner Certification'},
 ];
 
 export const featuredArticle = {
   title:'How NLP Helped Dr. PJ Ponciano Find Clarity In His Life',
   excerpt:'We all want success in our life right? We always think that it might be the next idea that will take us there. But we often forget that sometimes, the idea is already inside us.',
-  image:'/assets/june-smile.jpg',
+  image:'/assets/placeholder-thumb.svg',
   href:'https://juneacebedo.com/how-nlp-helped-dr-pj-ponciano-find-clarity-in-his-life/',
 };
 export const articles = [
-  {title:'How NLP Helped Dr. Mayella Overcome Tragedy', image:'/assets/mayella.jpg', href:'https://juneacebedo.com/how-nlp-helped-dr-mayella-overcome-tragedy/'},
-  {title:'Power2Change Life Transformation Seminar', image:'/assets/p2c-1.jpg', href:'https://juneacebedo.com/power2change-seminar/'},
-  {title:'Browse every article on the official journal', image:'/assets/stage-1.jpg', href:'https://juneacebedo.com/'},
+  {title:'How NLP Helped Dr. Mayella Overcome Tragedy', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/how-nlp-helped-dr-mayella-overcome-tragedy/'},
+  {title:'Power2Change Life Transformation Seminar', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/power2change-seminar/'},
+  {title:'Browse every article on the official journal', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/'},
 ];
 
 export const footerCols = [
