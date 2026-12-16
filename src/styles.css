@@ -768,3 +768,6 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 /* bigger logo */
 .nav .brand img{height:50px}
 @media(max-width:900px){.nav .brand img{height:42px}}
+/* logo two steps bigger */
+.nav .brand img{height:72px}
+@media(max-width:900px){.nav .brand img{height:58px}}
