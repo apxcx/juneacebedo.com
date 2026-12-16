@@ -14,7 +14,7 @@ export default function Nav({onBook,onInquire}:{onBook:()=>void;onInquire:(n:str
   const go=(id:string)=>{setOpen(false);setDrop(false);scrollToId(id)};
   return <>
     <header className={'nav'+(solid?' nav--solid':'')}>
-      <a className="brand" href="#top" onClick={e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}} aria-label="June Acebedo home"><img src="/assets/june-story.png" alt="June Acebedo"/></a>
+      <a className="brand" href="#top" onClick={e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}} aria-label="June Acebedo home"><span className="brand-name">June Acebedo</span></a>
       <ul className="nav-links">
         {links.map(([l,id])=>id==='services'
           ? <li key={id} ref={box} className="has-drop" onMouseEnter={()=>setDrop(true)} onMouseLeave={()=>setDrop(false)}>
