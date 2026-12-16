@@ -4,11 +4,11 @@ export const officialUrl = 'https://juneacebedo.com/';
 export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/placeholder-thumb.svg'};
 
 export const featured = [
-  {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/placeholder-thumb.svg', cta:'One-on-One Performance Coaching'},
-  {title:'POWER2CHANGE SEMINAR', sub:'A 2-day live experience', image:'/assets/placeholder-thumb.svg', cta:'Power2Change Seminar'},
-  {title:'NLP PRACTITIONER CERTIFICATION', sub:'Build the mental toolkit', image:'/assets/placeholder-thumb.svg', cta:'NLP Practitioner Certification'},
-  {title:'3-IN-1 MASTER PRACTITIONER', sub:'TLT®, Hypnosis & NLP Coaching', image:'/assets/placeholder-thumb.svg', cta:'3-in-1 Practitioner Certification'},
-  {title:'MIND UNLOCKED CONSULTANCY', sub:'NLP training for organizations', image:'/assets/placeholder-thumb.svg', cta:'Mind Unlocked Training & Consultancy'},
+  {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/june-coach.jpg', cta:'One-on-One Performance Coaching'},
+  {title:'POWER2CHANGE SEMINAR', sub:'A 2-day live experience', image:'/assets/p2c-1.jpg', cta:'Power2Change Seminar'},
+  {title:'NLP PRACTITIONER CERTIFICATION', sub:'Build the mental toolkit', image:'/assets/hypno-2.jpg', cta:'NLP Practitioner Certification'},
+  {title:'3-IN-1 MASTER PRACTITIONER', sub:'TLT®, Hypnosis & NLP Coaching', image:'/assets/stage-1.jpg', cta:'3-in-1 Practitioner Certification'},
+  {title:'MIND UNLOCKED CONSULTANCY', sub:'NLP training for organizations', image:'/assets/stage-2.jpg', cta:'Mind Unlocked Training & Consultancy'},
 ];
 
 export const pillars = [
