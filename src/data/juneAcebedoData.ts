@@ -1,7 +1,7 @@
 export const bookingUrl = 'https://calendly.com/jqacebedo/60min';
 export const officialUrl = 'https://juneacebedo.com/';
 
-export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/placeholder-thumb.svg'};
+export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/p2c-1.jpg'};
 
 export const featured = [
   {title:'1-ON-1 PERFORMANCE COACHING', sub:'Private breakthrough coaching', image:'/assets/june-coach.jpg', cta:'One-on-One Performance Coaching'},
