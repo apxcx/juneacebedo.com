@@ -677,3 +677,11 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .nav{padding-left:var(--pad);padding-right:var(--pad)}
 .brand img{filter:invert(1) brightness(2);mix-blend-mode:screen}
 @media(max-width:900px){.nav{padding-left:20px;padding-right:20px}}
+/* hero aligned to page container */
+.hero{margin-left:var(--pad);margin-right:var(--pad)}
+.hero-inner{padding-left:0;padding-right:0}
+.hero-card{right:0}
+.hero-copy{max-width:62%}
+@media(min-width:1201px){.hero h1 span{white-space:nowrap}}
+@media(max-width:1200px){.hero-copy{max-width:100%}}
+@media(max-width:900px){.hero{margin-left:10px;margin-right:10px}.hero-inner{padding-left:20px;padding-right:20px}.hero-card{right:20px}}
