@@ -625,3 +625,51 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .results{padding-bottom:72px}
 .events{padding-top:72px}
 @media(max-width:900px){.results{padding-bottom:56px}.events{padding-top:56px}}
+
+/* ---------- tablet & phone fixes ---------- */
+/* headline: always two lines, never clipped */
+.hero h1 span{display:block;white-space:normal}
+@media(max-width:900px){
+  .hero h1{font-size:clamp(30px,7.6vw,44px);max-width:none}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .hero-copy p{max-width:52vw}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .hero h1{font-size:4vw}
+}
+/* portrait banner on tablet */
+@media(max-width:1100px){
+  .pb-photo{background-size:cover;background-position:center 20%}
+}
+/* testimonial photo framing */
+@media(max-width:900px){.auth-photo{background-position:center 12%}}
+/* phone hero: text on top, face below, card at bottom */
+@media(max-width:600px){
+  .hero{height:auto;min-height:0;aspect-ratio:auto;padding-bottom:0}
+  .hero-inner{padding-top:24px;padding-bottom:20px;min-height:min(calc(100svh - 120px),720px);gap:0}
+  .hero h1{margin-bottom:12px}
+  .hero-copy p{margin-bottom:18px}
+  .hero-subject{height:46%;bottom:88px}
+  .hero-card{position:absolute;bottom:18px;right:20px}
+  .hero-card-img{height:78px}
+  /* room for sticky CTA */
+  body{padding-bottom:78px}
+  .sticky-cta+.drawer,footer{padding-bottom:96px}
+}
+/* tablet portrait hero: face lower, clear of CTA */
+@media(min-width:601px) and (max-width:900px){
+  .hero-subject{height:50%}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .hero-card{width:260px;bottom:28px;right:40px}
+  .hero-card-img{height:150px}
+  .hero-inner{padding-bottom:28px}
+}
+@media(max-width:600px){
+  .hero-inner{min-height:min(calc(100svh - 200px),660px)}
+}
+@media(min-width:901px) and (max-width:1200px){.hero-copy p{max-width:460px}}
+@media(max-width:400px){.hero h1{font-size:clamp(26px,7.4vw,44px)}}
+@media(max-width:600px){.hero-card-img span{font-size:13px;white-space:nowrap}}
+@media(min-width:901px) and (max-width:1200px){.hero-card-img span{font-size:21px}}
