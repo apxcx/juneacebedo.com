@@ -540,3 +540,25 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .badge{color:#fff}
 .ev-card .ev-badge{color:#fff;background:#1e70ea;border:1px solid #ffffff66;box-shadow:0 8px 24px #0006}
 .badge{color:#fff}
+
+/* spacing polish */
+.results{padding-top:0}
+.res-title{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.res-head h2{margin-bottom:0}
+.res-head{margin-bottom:48px;align-items:start}
+.res-head p{margin-top:6px}
+.insights{padding-bottom:0}
+.story{padding-bottom:100px}
+.pillars,.catalog{padding-top:110px;padding-bottom:110px}
+.events{padding-top:110px;padding-bottom:110px}
+.coaching{padding-top:110px;padding-bottom:110px}
+.advice{padding-top:110px;padding-bottom:110px}
+.authority{padding-top:110px;padding-bottom:110px}
+@media(max-width:900px){
+  .res-title{align-items:center;flex-wrap:wrap;gap:14px}
+  .res-head{margin-bottom:32px}
+  .res-head h2{margin-bottom:0}
+  .story{padding-bottom:80px}
+  .pillars,.catalog,.events,.coaching,.advice,.authority{padding-top:80px;padding-bottom:80px}
+}
+.client p{min-height:5.9em}

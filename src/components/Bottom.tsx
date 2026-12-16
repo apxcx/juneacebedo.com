@@ -10,7 +10,7 @@ export function Results(){
   const scroll=(d:number)=>ref.current?.scrollBy({left:d*(ref.current.clientWidth*.6),behavior:'smooth'});
   return <section className="results" id="results">
     <div className="res-head">
-      <div><Reveal><h2>Training equals results</h2></Reveal><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
+      <div className="res-title"><Reveal><h2>Training equals results</h2></Reveal><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
       <Reveal><p>Changing the way you think changes what you’re able to do. These are real clients of Dr. Acebedo’s certification and coaching programs.</p>
         <div className="stat-row">{stats.map(s=><div className="stat" key={s.value}><strong>{s.value}</strong><b>{s.label}</b><span>{s.note}</span></div>)}</div></Reveal>
     </div>
