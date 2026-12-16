@@ -698,3 +698,8 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .hero-inner{padding-bottom:20px}
 }
 @media(min-width:901px) and (max-width:1300px){.hero-card-img span{font-size:17px}}
+/* event card inner spacing */
+.hero-card .hero-card-img{padding:0 18px 14px}
+.hero-card .hero-card-img span{font-size:clamp(16px,1.5vw,24px);line-height:1;padding:0;white-space:nowrap;overflow:hidden;text-overflow:clip;max-width:100%}
+.hero-card .hero-card-label{margin-bottom:10px}
+@media(max-width:600px){.hero-card .hero-card-img{padding:0 10px 8px}.hero-card .hero-card-img span{font-size:11px}}
