@@ -1,7 +1,7 @@
-import {useRef, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {ArrowRight, ArrowUpRight} from 'lucide-react';
 import {motion} from 'framer-motion';
-import {featured, heroCard, pillars, certifications, storyTabs} from '../data/juneAcebedoData';
+import {featured, heroCard, pillars, certifications, storyTabs, clients} from '../data/juneAcebedoData';
 import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
 
 type P=(m:ModalState)=>void;
@@ -55,13 +55,25 @@ export function PillarSplit(){
 }
 
 export function AuthorityBlue(){
+  const quotes=clients.filter(c=>!c.isPhoto).slice(0,3);
+  const [i,setI]=useState(0);
+  const [paused,setPaused]=useState(false);
+  useEffect(()=>{if(paused)return;const t=setInterval(()=>setI(v=>(v+1)%quotes.length),8000);return ()=>clearInterval(t)},[paused,quotes.length]);
+  const q=quotes[i];
   return <section className="authority">
-    <div className="auth-top">
-      <div className="auth-photo"/>
+    <div className="auth-top" onMouseEnter={()=>setPaused(true)} onMouseLeave={()=>setPaused(false)}>
+      <motion.div key={q.name+'-img'} className="auth-photo" initial={{opacity:0,scale:1.03}} animate={{opacity:1,scale:1}} transition={{duration:.6}} style={{backgroundImage:`url(${q.image})`}} role="img" aria-label={q.name}/>
       <Reveal className="auth-quote">
         <span className="eyebrow light">FROM OUR CLIENTS</span>
-        <blockquote>“Releasing my inner conflicts helped me improve my medical practice. This is all thanks to Dr. June Acebedo’s NLP Certification. I learned the right mental tools to overcome my inner conflicts and rise above myself. Definitely worth it!”</blockquote>
-        <b>Dr. Randi “Arbs” Ponciano</b><span className="role">Aesthetic Surgeon</span>
+        <span className="auth-mark" aria-hidden="true">“</span>
+        <motion.blockquote key={q.name} initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{duration:.45}}>{q.quote}</motion.blockquote>
+        <div className="auth-by"><div><b>{q.name}</b><span className="role">{q.role}</span></div>
+          <div className="auth-ctrl">
+            <button aria-label="Previous testimonial" onClick={()=>setI((i-1+quotes.length)%quotes.length)}>&larr;</button>
+            <div className="auth-dots">{quotes.map((x,k)=><button key={x.name} className={k===i?'on':''} aria-label={'Testimonial from '+x.name} onClick={()=>setI(k)}/>)}</div>
+            <button aria-label="Next testimonial" onClick={()=>setI((i+1)%quotes.length)}>&rarr;</button>
+          </div>
+        </div>
       </Reveal>
     </div>
     <div className="certs">{certifications.map(c=><div className="cert" key={c.abbr}><span className="cert-badge">{c.abbr}</span><div><b>{c.name}</b><span>{c.role}</span></div></div>)}</div>
