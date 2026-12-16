@@ -587,3 +587,5 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .tab-thumb{height:200px}
 }
 .story-split{align-items:center}
+.insights{padding-bottom:110px}
+@media(max-width:900px){.insights{padding-bottom:80px}}
