@@ -29,10 +29,10 @@ export const certifications = [
 ];
 
 export const storyTabs = [
-  {key:'The Struggle', body:'Before I found the tools that changed my life, I was stuck—in cycles of self-doubt, fears I couldn’t explain, and pain that didn’t seem to have a beginning or an end. Most of all, I was stuck pretending to be okay.', image:'/assets/june-smile.jpg'},
-  {key:'The Clinical Study', body:'I wanted to understand these tools on more than a personal level, so I led a clinical study to look at the psychological impact of NLP, Time Line Therapy® and Hypnotherapy on real lives.', image:'/assets/hypno-2.jpg'},
-  {key:'The Breakthrough', body:'For the first time, I felt like I had the tools to reclaim my power—to stop running from my past and instead rewrite it. I became the first Filipino NLP Master Trainer certified by the American Board of NLP.', image:'/assets/june-suit.jpg'},
-  {key:'The Mission', body:'Now I coach Filipinos—introverts, leaders, breadwinners and dreamers—who are ready to take back control of their minds. Today, I don’t just teach change. I ignite it.', image:'/assets/stage-2.jpg'},
+  {key:'The Struggle', body:'Before I found the tools that changed my life, I was stuck—in cycles of self-doubt, fears I couldn’t explain, and pain that didn’t seem to have a beginning or an end. Most of all, I was stuck pretending to be okay.', image:'/assets/placeholder-thumb.svg'},
+  {key:'The Clinical Study', body:'I wanted to understand these tools on more than a personal level, so I led a clinical study to look at the psychological impact of NLP, Time Line Therapy® and Hypnotherapy on real lives.', image:'/assets/placeholder-thumb.svg'},
+  {key:'The Breakthrough', body:'For the first time, I felt like I had the tools to reclaim my power—to stop running from my past and instead rewrite it. I became the first Filipino NLP Master Trainer certified by the American Board of NLP.', image:'/assets/placeholder-thumb.svg'},
+  {key:'The Mission', body:'Now I coach Filipinos—introverts, leaders, breadwinners and dreamers—who are ready to take back control of their minds. Today, I don’t just teach change. I ignite it.', image:'/assets/placeholder-thumb.svg'},
 ];
 
 export const stats = [

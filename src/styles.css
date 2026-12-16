@@ -530,3 +530,6 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .pillar.on{color:var(--ink)}
 .pillar-list .kicker,.pillar-list small{color:var(--navy,#07295a)}
 .pillar-text{color:#33425e}
+.story-card{background:url('/assets/placeholder.svg') center/cover}
+.story-card img{object-fit:contain}
+.story-card img{display:none}
