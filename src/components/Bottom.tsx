@@ -1,4 +1,4 @@
-import {useRef} from 'react';
+import {useRef, useState} from 'react';
 import {ArrowRight, ArrowUpRight, CalendarDays, MapPin, Mail} from 'lucide-react';
 import {stats, clients, catalog, featuredArticle, articles, footerCols} from '../data/juneAcebedoData';
 import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
@@ -56,6 +56,31 @@ export function Insights(){
     <div className="ins-split">
       <a className="ins-feature" href={featuredArticle.href} target="_blank" rel="noreferrer"><div className="ins-feat-img" style={{backgroundImage:`url(${featuredArticle.image})`}}/><h3>{featuredArticle.title}</h3><p>{featuredArticle.excerpt}</p><span className="link-arrow">Read story <ArrowRight size={14}/></span></a>
       <div className="ins-list">{articles.map(a=><a key={a.title} className="ins-row" href={a.href} target="_blank" rel="noreferrer"><span className="ins-thumb" style={{backgroundImage:`url(${a.image})`}}/><b>{a.title}</b></a>)}</div>
+    </div>
+  </section>;
+}
+
+const videos=[
+  {id:'hwBHimKrbjg',title:'Unlocking the Power of NLP, Time Line Therapy & Hypnotherapy'},
+  {id:'ouvkW8qhXAU',title:'Real Stories. Real Transformations.'},
+  {id:'rUcaAaDkra4',title:'It\u2019s Not Yet Too Late!'},
+  {id:'BP9FngbsTNs',title:'Sometimes Love Isn\u2019t Enough\u2026'},
+];
+function Thumb({v,active,onPlay,big}:{v:(typeof videos)[number];active:boolean;onPlay:()=>void;big?:boolean}){
+  if(active) return <div className={'vid-frame'+(big?' big':'')}><iframe src={'https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0'} title={v.title} allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/></div>;
+  return <button className={'vid-thumb'+(big?' big':'')} onClick={onPlay} aria-label={'Play video: '+v.title} style={{backgroundImage:`url(https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg),url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`}}>
+    <span className="vid-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+  </button>;
+}
+
+export function VideoSection(){
+  const [active,setActive]=useState<string|null>(null);
+  const [featured,...rest]=videos;
+  return <section className="videos" id="watch">
+    <div className="vid-head"><div><span className="vid-kicker">On YouTube</span><h2>Watch Dr. June</h2></div><a className="link-arrow light" href="https://www.youtube.com/@nlptrainerjuneacebedo4435" target="_blank" rel="noreferrer">Visit the channel <ArrowRight size={14}/></a></div>
+    <div className="vid-split">
+      <div className="vid-feature"><Thumb v={featured} big active={active===featured.id} onPlay={()=>setActive(featured.id)}/><h3>{featured.title}</h3></div>
+      <div className="vid-list">{rest.map(v=><div key={v.id} className="vid-row"><Thumb v={v} active={active===v.id} onPlay={()=>setActive(v.id)}/><button className="vid-title" onClick={()=>setActive(v.id)}>{v.title}</button></div>)}</div>
     </div>
   </section>;
 }

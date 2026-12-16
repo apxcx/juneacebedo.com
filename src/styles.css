@@ -496,3 +496,31 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .hero h1{font-size:clamp(34px,4.3vw,64px);max-width:660px}
   .hero-subject{left:64%}
 }
+
+/* video section */
+.videos{background:#05080d;color:#fff;padding:110px 56px}
+.vid-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px}
+.vid-kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-2);margin-bottom:10px}
+.vid-head h2{font-size:clamp(34px,4vw,56px);letter-spacing:-.035em;line-height:1}
+.link-arrow.light{color:#fff}
+.vid-split{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.vid-frame,.vid-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:18px;overflow:hidden;background-size:cover;background-position:center;background-color:#0b1424;box-shadow:0 20px 50px #000a}
+.vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid-thumb:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0009,transparent 50%)}
+.vid-play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:#fff;color:#0a0a0a;display:grid;place-items:center;transition:transform .2s;box-shadow:0 8px 24px #0008}
+.vid-thumb:hover .vid-play{transform:scale(1.08)}
+.vid-thumb:not(.big) .vid-play{width:44px;height:44px}
+.vid-feature h3{font-size:26px;letter-spacing:-.02em;margin-top:18px;line-height:1.2}
+.vid-list{display:flex;flex-direction:column;gap:22px}
+.vid-row{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center}
+.vid-title{background:none;border:0;color:#fff;text-align:left;font-size:18px;font-weight:700;letter-spacing:-.02em;line-height:1.25;padding:0}
+.vid-title:hover{color:var(--blue-2)}
+@media(max-width:1100px){.vid-split{grid-template-columns:1fr}.vid-row{grid-template-columns:220px 1fr}}
+@media(max-width:900px){
+  .videos{padding:80px 20px}
+  .vid-head{flex-direction:column;align-items:flex-start}
+  .vid-row{grid-template-columns:1fr;gap:10px}
+  .vid-feature h3,.vid-title{font-size:17px}
+  .vid-split{gap:28px}
+}
+.vid-thumb{background-size:cover}

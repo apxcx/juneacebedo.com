@@ -2,7 +2,7 @@ import {useState} from 'react';
 import {AnimatePresence} from 'framer-motion';
 import Nav from './components/Nav';
 import {Hero, FeaturedCarousel, PortraitBanner, PillarSplit, AuthorityBlue, StoryBlock, CoachingAdvice} from './components/Top';
-import {Results, EventBanner, Coaching, Catalog, Insights, FinalCta, Footer} from './components/Bottom';
+import {Results, EventBanner, Coaching, Catalog, Insights, VideoSection, FinalCta, Footer} from './components/Bottom';
 import {Modal, type ModalState} from './components/ui';
 import {CalendarDays} from 'lucide-react';
 
@@ -23,6 +23,7 @@ export default function App(){
       <Coaching onBook={setModal}/>
       <Catalog onInquire={name=>setModal({kind:'program',name})}/>
       <Insights/>
+      <VideoSection/>
       <FinalCta onBook={setModal}/>
     </main>
     <Footer onBook={setModal}/>

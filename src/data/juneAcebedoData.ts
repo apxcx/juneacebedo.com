@@ -70,5 +70,5 @@ export const footerCols = [
   {head:'Programs', links:[['One-on-One Coaching','#coaching'],['Power2Change Seminar','#events']]},
   {head:'Certifications', links:[['NLP Practitioner','#services'],['3-in-1 Practitioner','#services'],['4-in-1 Master Practitioner','#services'],['Mind Unlocked Consultancy','#services']]},
   {head:'About Dr. June', links:[['His Story','#about'],['Client Results','#results']]},
-  {head:'Resources', links:[['Latest Insights','#blog'],['Official Site','https://juneacebedo.com/']]},
+  {head:'Resources', links:[['Latest Insights','#blog'],['Watch Videos','#watch'],['Official Site','https://juneacebedo.com/']]},
 ];
