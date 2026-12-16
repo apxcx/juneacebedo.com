@@ -529,3 +529,4 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .pillar:hover{color:var(--blue)}
 .pillar.on{color:var(--ink)}
 .pillar-list .kicker,.pillar-list small{color:var(--navy,#07295a)}
+.pillar-text{color:#33425e}
