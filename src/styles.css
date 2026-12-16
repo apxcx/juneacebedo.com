@@ -685,3 +685,16 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(min-width:1201px){.hero h1 span{white-space:nowrap}}
 @media(max-width:1200px){.hero-copy{max-width:100%}}
 @media(max-width:900px){.hero{margin-left:10px;margin-right:10px}.hero-inner{padding-left:20px;padding-right:20px}.hero-card{right:20px}}
+/* hero text clear of subject */
+@media(min-width:901px){
+  .hero h1{font-size:clamp(34px,3.8vw,56px);max-width:700px}
+  .hero-copy p{font-size:17px;max-width:520px}
+  .hero-subject{left:67%}
+}
+@media(min-width:901px) and (max-width:1100px){.hero h1{font-size:3.3vw}}
+@media(min-width:901px) and (max-width:1300px){
+  .hero-card{width:250px;bottom:16px}
+  .hero-card-img{height:140px}
+  .hero-inner{padding-bottom:20px}
+}
+@media(min-width:901px) and (max-width:1300px){.hero-card-img span{font-size:17px}}
