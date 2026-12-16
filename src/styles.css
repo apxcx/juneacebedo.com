@@ -703,3 +703,12 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .hero-card .hero-card-img span{font-size:clamp(16px,1.5vw,24px);line-height:1;padding:0;white-space:nowrap;overflow:hidden;text-overflow:clip;max-width:100%}
 .hero-card .hero-card-label{margin-bottom:10px}
 @media(max-width:600px){.hero-card .hero-card-img{padding:0 10px 8px}.hero-card .hero-card-img span{font-size:11px}}
+/* hero text inset from container edge */
+@media(min-width:901px){
+  .hero-inner{padding-left:clamp(24px,3.2vw,52px);padding-right:0}
+  .hero-card{right:clamp(24px,3.2vw,52px)}
+  .hero h1{font-size:clamp(34px,3.5vw,52px);max-width:660px}
+}
+@media(min-width:901px) and (max-width:1100px){.hero h1{font-size:3.1vw}}
+@media(max-width:900px){.hero-inner{padding-left:24px;padding-right:24px}.hero-card{right:24px}}
+@media(max-width:600px){.hero-inner{padding-left:20px;padding-right:20px}.hero-card{right:20px}}
