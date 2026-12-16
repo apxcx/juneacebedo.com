@@ -76,9 +76,10 @@ export function StoryBlock(){
       <div className="story-card" role="img" aria-label="Dr. June Acebedo"/>
       <Reveal className="story-copy"><p>I wasn’t always the man on stage with answers. Before I found the tools that changed my life, I was stuck in cycles of self-doubt and fears I couldn’t explain. Everything shifted when I discovered Neuro-Linguistic Programming, Time Line Therapy®, and Hypnotherapy.</p><a className="btn ghost" href="https://juneacebedo.com/about-me/" target="_blank" rel="noreferrer">Read full story</a></Reveal>
     </div>
+    <div className="tab-bar tab-bar-wide">{storyTabs.map((s,k)=><button key={s.key} className={k===t?'on':''} onClick={()=>setT(k)}>{s.key}</button>)}</div>
     <div className="tabs">
-      <div className="tab-bar">{storyTabs.map((s,k)=><button key={s.key} className={k===t?'on':''} onClick={()=>setT(k)}>{s.key}</button>)}</div>
-      <div className="tab-body"><motion.div key={t} initial={{opacity:0,y:8}} animate={{opacity:1,y:0}}><p>{storyTabs[t].body}</p></motion.div><div className="tab-thumb" style={{backgroundImage:`url(${storyTabs[t].image})`}}/></div>
+      <div className="tab-body"><motion.div key={t} initial={{opacity:0,y:8}} animate={{opacity:1,y:0}}><p>{storyTabs[t].body}</p></motion.div></div>
+      <div className="tab-thumb" style={{backgroundImage:`url(${storyTabs[t].image})`}}/>
     </div>
   </section>;
 }

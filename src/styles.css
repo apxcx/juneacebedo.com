@@ -562,3 +562,28 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .pillars,.catalog,.events,.coaching,.advice,.authority{padding-top:80px;padding-bottom:80px}
 }
 .client p{min-height:5.9em}
+
+/* unified container: align all section edges */
+:root{--pad:clamp(20px,5vw,72px)}
+.dark-section,.pillars,.advice,.story,.results,.events,.coaching,.catalog,.insights,.videos{padding-left:var(--pad);padding-right:var(--pad)}
+.pillars>*, .advice>*, .story>*, .results>*, .catalog>*, .insights>*, .videos>*{max-width:1320px;margin-left:auto;margin-right:auto;width:100%}
+.cat-head,.vid-head{max-width:1320px;margin-left:auto;margin-right:auto}
+.videos{max-width:none}
+@media(max-width:900px){:root{--pad:20px}}
+
+/* layout fixes */
+.pillars{align-items:stretch}
+.pillar-photo{min-height:480px;height:100%}
+.story-card{height:480px}
+.tab-bar-wide{margin:56px 0 28px;border-top:1px solid var(--line);padding-top:26px}
+.tabs{margin-top:0;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;border:0;padding-top:0}
+.tab-body p{font-size:20px;line-height:1.55;max-width:none}
+.tab-thumb{height:300px}
+@media(max-width:900px){
+  .pillar-photo{min-height:340px}
+  .story-card{height:320px}
+  .tabs{grid-template-columns:1fr;gap:24px}
+  .tab-body p{font-size:16px}
+  .tab-thumb{height:200px}
+}
+.story-split{align-items:center}
