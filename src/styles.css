@@ -524,3 +524,8 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .vid-split{gap:28px}
 }
 .vid-thumb{background-size:cover}
+/* pillar text colors */
+.pillar{color:#1c3f78}
+.pillar:hover{color:var(--blue)}
+.pillar.on{color:var(--ink)}
+.pillar-list .kicker,.pillar-list small{color:var(--navy,#07295a)}
