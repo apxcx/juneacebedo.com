@@ -3,6 +3,7 @@ import {ArrowRight, ArrowUpRight} from 'lucide-react';
 import {motion} from 'framer-motion';
 import {featured, heroCard, pillars, certifications, storyTabs, clients} from '../data/juneAcebedoData';
 import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
+import {navigate} from '../router';
 
 type P=(m:ModalState)=>void;
 
@@ -29,7 +30,7 @@ export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
   const ref=useRef<HTMLDivElement>(null);
   const scroll=(dir:number)=>{const el=ref.current;if(!el)return;el.scrollBy({left:dir*(el.clientWidth*.55),behavior:'smooth'})};
   return <section className="dark-section featured" id="services">
-    <div className="sec-head dark"><h2>Start your transformation</h2><span className="sec-sub">Choose your next step <ArrowRight size={14}/></span><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
+    <div className="sec-head dark"><h2>Start your transformation</h2><button type="button" className="sec-sub" onClick={()=>navigate('/services')}>Choose your next step <ArrowRight size={14}/></button><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></div>
     <div className="f-row" ref={ref}>
       {featured.map((f,i)=><Reveal key={f.title} delay={i*.06} className="f-card"><button className="f-card-img" style={{backgroundImage:`url(${f.image})`}} onClick={()=>onInquire(f.cta)} aria-label={f.title}>
         <span className="f-card-shade"/><span className="f-card-txt"><small>DR. JUNE ACEBEDO</small><strong>{f.title}</strong><em>{f.sub}</em></span></button></Reveal>)}
