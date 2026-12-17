@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {AnimatePresence, motion} from 'framer-motion';
 import {Menu, X, ArrowRight, ChevronDown, CalendarDays} from 'lucide-react';
 import {scrollToId} from './ui';
-import {navigate} from '../router';
+import {navigate, goHome} from '../router';
 import {catalog} from '../data/juneAcebedoData';
 
 const links:[string,string][]=[['Home','top'],['About Me','about'],['Our Services','services'],['Blog','blog'],['Contact Us','contact']];
@@ -14,8 +14,9 @@ export default function Nav({onBook,onInquire,page='home'}:{onBook:()=>void;onIn
   useEffect(()=>{const k=(e:MouseEvent)=>{if(box.current&&!box.current.contains(e.target as Node))setDrop(false)};document.addEventListener('mousedown',k);return()=>document.removeEventListener('mousedown',k)},[]);
   const go=(id:string)=>{
     setOpen(false);setDrop(false);
-    if(page==='home'){ if(id==='top'){window.scrollTo({top:0,behavior:'smooth'})} else scrollToId(id); return; }
-    window.location.href = id==='top' ? '/' : '/#'+id;
+    if(page==='home'){ if(window.location.hash) history.replaceState(null,'','/'); if(id==='top'){window.scrollTo({top:0,behavior:'smooth'})} else scrollToId(id); return; }
+    if(id==='top'){ window.scrollTo({top:0,behavior:'smooth'}); return; }
+    goHome(id);
   };
   return <>
     <header className={'nav'+(solid?' nav--solid':'')}>
