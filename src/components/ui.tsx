@@ -5,10 +5,10 @@ import {bookingUrl} from '../data/juneAcebedoData';
 
 export type ModalState = {kind:'clarity'} | {kind:'program'; name:string} | null;
 
-export function scrollToId(id:string, instant=false){
+export function scrollToId(id:string, instant=false, offset=80){
   const el=document.getElementById(id); if(!el) return;
   const reduce=instant||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-80, behavior: reduce?'auto':'smooth'});
+  window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-offset, behavior: reduce?'auto':'smooth'});
 }
 export function Reveal({children, className='', delay=0}:{children?:ReactNode; className?:string; delay?:number}){
   return <motion.div className={className} initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.15}} transition={{duration:.55,delay,ease:[0.2,0.7,0.2,1]}}>{children}</motion.div>;

@@ -1,7 +1,7 @@
 import {motion} from 'framer-motion';
 import {ArrowRight, Check, CalendarDays} from 'lucide-react';
 import {Reveal, type ModalState} from './ui';
-import {goHome} from '../router';
+import {goHome, navigate} from '../router';
 import {certifications} from '../data/juneAcebedoData';
 
 const chapters = [
@@ -51,7 +51,7 @@ export default function AboutPage({onBook}:{onBook:(s:ModalState)=>void}){
           <p>I help you overcome your self-doubts and fears, develop your self-confidence, and be the <em>HERO</em> of your life.</p>
           <div className="about-hero-cta">
             <button className="btn white" onClick={()=>onBook({kind:'clarity'})}>Book a discovery session</button>
-            <button className="link-arrow light" onClick={()=>goHome('services')}>Our services <ArrowRight size={14}/></button>
+            <button className="link-arrow light" onClick={()=>navigate('/services')}>Our services <ArrowRight size={14}/></button>
           </div>
         </motion.div>
         <motion.div className="about-portrait" initial={{opacity:0,scale:1.04}} animate={{opacity:1,scale:1}} transition={{duration:.8}} role="img" aria-label="Dr. June Acebedo"/>

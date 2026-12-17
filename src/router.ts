@@ -14,6 +14,12 @@ export function goHome(id?:string){
   if(window.location.hash) history.replaceState(null,'','/');
   window.dispatchEvent(new Event('route'));
 }
+/** Navigate to a site section from anywhere. */
+export function goSection(id:string){
+  if(id==='about') return navigate('/about');
+  if(id==='services') return navigate('/services');
+  goHome(id);
+}
 export function navigate(to:string){
   if(to==='/') return goHome();
   push(to);

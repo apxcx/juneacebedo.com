@@ -863,3 +863,47 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 }
 .about-certs .cert-badge{color:#fff;font-weight:800}
 .about-cta-shade{background:linear-gradient(90deg,#05080df2 28%,#0b1d4e80 55%,#0b1d4e10 75%),linear-gradient(0deg,#05080daa,transparent 45%)}
+/* ===== SERVICES PAGE ===== */
+.svc-hero .about-copy h1{max-width:14ch}
+.svc-portrait{background:url('/assets/june-smile.jpg') center 15%/cover}
+.svc-jump{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.svc-jump-in{max-width:1320px;margin:0 auto;padding:0 var(--pad);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.svc-jump-in::-webkit-scrollbar{display:none}
+.svc-jump a{flex:none;padding:18px 0 16px;margin-right:22px;font-size:14px;font-weight:700;color:#33425e;border-bottom:2px solid transparent;white-space:nowrap;text-decoration:none}
+.svc-jump a:hover{color:var(--blue);border-color:var(--blue)}
+.svc-list{max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,110px) var(--pad)}
+.svc-anchor{scroll-margin-top:96px}
+.svc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,80px);align-items:start;padding:clamp(48px,6vw,88px) 0;border-top:1px solid var(--line)}
+.svc-anchor:first-child .svc{border-top:0;padding-top:0}
+.svc--flip .svc-media{order:2}
+.svc-media{position:sticky;top:120px}
+.svc-photo{aspect-ratio:4/5;border-radius:26px;background-size:cover;background-position:center;box-shadow:0 30px 60px #07295a26}
+.svc-facts{list-style:none;margin:-34px 22px 0;position:relative;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 14px 34px #07295a1f;display:flex;flex-wrap:wrap;gap:8px}
+.svc-facts li{font-size:12.5px;font-weight:700;color:var(--navy);background:var(--gray);border-radius:999px;padding:6px 12px}
+.svc-n{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.svc-copy h2{font-size:clamp(28px,3vw,44px);letter-spacing:-.04em;line-height:1.08;margin-bottom:22px;max-width:20ch}
+.svc-qs{margin-bottom:26px;padding-left:20px;border-left:3px solid var(--blue)}
+.svc-qs p{font-size:clamp(17px,1.4vw,20px);font-weight:700;color:var(--ink);line-height:1.45;margin-bottom:8px}
+.svc-lead{font-size:clamp(17px,1.35vw,20px)!important;font-weight:600;color:var(--ink)!important;margin-bottom:18px!important}
+.svc-copy>p{font-size:16px;line-height:1.7;color:#33425e;max-width:700px;margin-bottom:16px}
+.svc-learn{margin:30px 0 34px;background:var(--gray);border-radius:22px;padding:26px 26px 22px}
+.svc-learn h3{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.svc-learn ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.svc-learn li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45;color:#1b2740}
+.svc-learn li svg{flex:none;color:var(--blue);margin-top:2px}
+.svc-grads{background:#05080d;color:#fff;padding:clamp(64px,8vw,110px) var(--pad)}
+.svc-grads>div,.svc-grads>.about-head{max-width:1320px;margin-left:auto;margin-right:auto}
+.svc-grads .about-head{color:#fff}.svc-grads .about-head h2{color:#fff}.svc-grads .about-head p{color:#c5d0e6}
+.grad-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grad{border-radius:22px;overflow:hidden;background:#0d1626}
+.grad-photo{aspect-ratio:4/5;background-size:cover;background-position:center top}
+.grad span{display:block;padding:14px 16px 16px;font-weight:700;font-size:15px;color:#fff}
+@media(max-width:1000px){.svc{grid-template-columns:1fr}.svc-media,.svc--flip .svc-media{position:relative;top:0;order:0;max-width:520px;margin:0 auto 12px}.svc-photo{aspect-ratio:16/11}.svc-facts{margin:-28px 16px 0}}
+@media(max-width:700px){.svc-learn ul{grid-template-columns:1fr}.grad-grid{grid-template-columns:1fr 1fr}.svc-jump a{font-size:13px;margin-right:16px}.svc-portrait{max-width:100%}}
+.svc-page{background:#fff;color:var(--ink)}
+.svc-page .svc-grads{color:#fff}
+.link-arrow{background:none;border:0;padding:0;cursor:pointer;color:inherit}
+.svc-copy h2{letter-spacing:-.025em}
+.svc-jump{top:84px}
+.svc-anchor{scroll-margin-top:150px}
+@media(max-width:900px){.svc-jump{top:76px}}
