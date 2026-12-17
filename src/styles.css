@@ -1041,3 +1041,8 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .contact-form .cf-row label{min-width:0}
 .contact-form .cf-row input,.contact-form .cf-row select{width:100%;box-sizing:border-box}
 @media(max-width:640px){.contact-form form{grid-template-columns:1fr}.contact-form .cf-row{grid-template-columns:1fr}}
+
+/* Page-specific hero placeholders until final photography is selected */
+.svc-portrait{background-image:url('/assets/placeholder-services.svg')}
+.blog-hero-photo{background-image:url('/assets/placeholder-blog.svg')}
+.contact-portrait{background-image:url('/assets/placeholder-contact.svg')}
