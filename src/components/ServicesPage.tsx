@@ -2,6 +2,7 @@ import {motion} from 'framer-motion';
 import {ArrowRight, Check, CalendarDays} from 'lucide-react';
 import {Reveal, type ModalState} from './ui';
 import {goHome} from '../router';
+import {bookingUrl} from '../data/juneAcebedoData';
 
 type Svc = {
   n:string; key:string; short:string; title:string;
@@ -169,7 +170,9 @@ export default function ServicesPage({onBook}:{onBook:(s:ModalState)=>void}){
           <p className="svc-lead">{s.lead}</p>
           {s.body.map(b=><p key={b}>{b}</p>)}
           {s.learn&&<div className="svc-learn"><h3>You’ll learn</h3><ul>{s.learn.map(l=><li key={l}><Check size={16}/>{l}</li>)}</ul></div>}
-          <button className="btn blue" onClick={()=>act(s)}>{s.cta==='Book a discovery session'&&<CalendarDays size={16}/>}{s.cta}</button>
+          {s.cta==='Ask about dates'
+            ? <a className="btn blue" href={bookingUrl} target="_blank" rel="noreferrer">{s.cta}</a>
+            : <button className="btn blue" onClick={()=>act(s)}>{s.cta==='Book a discovery session'&&<CalendarDays size={16}/>}{s.cta}</button>}
         </div>
       </Reveal></div>)}
     </section>
