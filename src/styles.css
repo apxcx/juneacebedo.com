@@ -1050,3 +1050,14 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .svc-hero .about-hero-in,.blog-hero .about-hero-in,.contact-hero .about-hero-in{grid-template-columns:1fr!important}
 .svc-hero .svc-portrait,.blog-hero .blog-hero-photo,.contact-hero .contact-portrait{display:none}
 .svc-hero .about-copy,.blog-hero .about-copy,.contact-hero .about-copy{max-width:760px}
+/* Shared inner-page container and hero rhythm */
+:root{--page-max:1320px}
+.svc-page .about-hero-in,.blog-page .about-hero-in,.contact-page .about-hero-in,
+.svc-page .svc-list,.blog-page .blog-list,.contact-page .contact-main{width:100%;max-width:var(--page-max)}
+.svc-page .about-hero,.blog-page .about-hero,.contact-page .about-hero{min-height:620px;display:flex;align-items:center;padding-top:64px;padding-bottom:64px}
+.svc-page .about-hero-in,.blog-page .about-hero-in,.contact-page .about-hero-in{margin-top:0;margin-bottom:0}
+.svc-page .svc-list,.blog-page .blog-list,.contact-page .contact-main{padding-top:80px;padding-bottom:80px}
+@media(max-width:900px){
+  .svc-page .about-hero,.blog-page .about-hero,.contact-page .about-hero{min-height:0;padding-top:64px;padding-bottom:72px}
+  .svc-page .svc-list,.blog-page .blog-list,.contact-page .contact-main{padding-top:56px;padding-bottom:64px}
+}
