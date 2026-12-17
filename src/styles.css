@@ -1061,3 +1061,6 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   .svc-page .about-hero,.blog-page .about-hero,.contact-page .about-hero{min-height:0;padding-top:64px;padding-bottom:72px}
   .svc-page .svc-list,.blog-page .blog-list,.contact-page .contact-main{padding-top:56px;padding-bottom:64px}
 }
+.svc-hero .about-copy h1{max-width:none}
+.svc-hero .about-copy h1 span{display:block}
+@media(min-width:901px){.svc-hero .about-copy h1 span{white-space:nowrap}}

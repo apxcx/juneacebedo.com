@@ -143,7 +143,7 @@ export default function ServicesPage({onBook}:{onBook:(s:ModalState)=>void}){
       <div className="about-hero-in">
         <motion.div className="about-copy" initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{duration:.6,ease:[0.2,0.7,0.2,1]}}>
           <span className="eyebrow light">Our Services</span>
-          <h1>Break free from the walls that were keeping you back.</h1>
+          <h1><span>Break free from the walls</span><span>that were keeping you back.</span></h1>
           <p>One-on-one coaching, life-changing seminars, and ABNLP-approved NLP certifications, all led by Dr. June Acebedo.</p>
           <div className="about-hero-cta">
             <button className="btn white" onClick={()=>onBook({kind:'clarity'})}>Book a discovery session</button>
