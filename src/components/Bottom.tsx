@@ -2,6 +2,7 @@ import {useRef, useState} from 'react';
 import {ArrowRight, ArrowUpRight, CalendarDays, MapPin, Mail} from 'lucide-react';
 import {stats, clients, catalog, featuredArticle, articles, footerCols} from '../data/juneAcebedoData';
 import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
+import {navigate} from '../router';
 
 type P=(m:ModalState)=>void;
 
@@ -47,7 +48,7 @@ export function Catalog({onInquire}:{onInquire:(n:string)=>void}){
 
 export function Insights(){
   return <section className="insights" id="blog">
-    <div className="ins-head"><h2>Latest insights &amp; stories</h2><a className="link-arrow" href="https://juneacebedo.com/" target="_blank" rel="noreferrer">Explore blog <ArrowRight size={14}/></a></div>
+    <div className="ins-head"><h2>Latest insights &amp; stories</h2><a className="link-arrow" href="/blog" onClick={e=>{e.preventDefault();navigate('/blog')}}>Explore blog <ArrowRight size={14}/></a></div>
     <div className="ins-split">
       <a className="ins-feature" href={featuredArticle.href} target="_blank" rel="noreferrer"><div className="ins-feat-img" style={{backgroundImage:`url(${featuredArticle.image})`}}/><h3>{featuredArticle.title}</h3><p>{featuredArticle.excerpt}</p><span className="link-arrow">Read story <ArrowRight size={14}/></span></a>
       <div className="ins-list">{articles.map(a=><a key={a.title} className="ins-row" href={a.href} target="_blank" rel="noreferrer"><span className="ins-thumb" style={{backgroundImage:`url(${a.image})`}}/><b>{a.title}</b><span className="ins-go"><ArrowUpRight size={18}/></span></a>)}</div>
