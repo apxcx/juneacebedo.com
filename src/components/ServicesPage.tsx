@@ -170,7 +170,7 @@ export default function ServicesPage({onBook}:{onBook:(s:ModalState)=>void}){
           <p className="svc-lead">{s.lead}</p>
           {s.body.map(b=><p key={b}>{b}</p>)}
           {s.learn&&<div className="svc-learn"><h3>You’ll learn</h3><ul>{s.learn.map(l=><li key={l}><Check size={16}/>{l}</li>)}</ul></div>}
-          {s.cta==='Ask about dates'
+          {s.cta==='Ask about dates'||s.cta==='Talk to Dr. June about your team'
             ? <a className="btn blue" href={bookingUrl} target="_blank" rel="noreferrer">{s.cta}</a>
             : <button className="btn blue" onClick={()=>act(s)}>{s.cta==='Book a discovery session'&&<CalendarDays size={16}/>}{s.cta}</button>}
         </div>
