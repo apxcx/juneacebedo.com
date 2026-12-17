@@ -1034,3 +1034,10 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .authority .cert-badge--logo img{padding:12px}
 .authority .cert-badge--logo img[src*="lg-coach"]{padding:0;width:94%;height:auto}
 @media(max-width:620px){.authority .cert-badge--logo{width:80px;height:80px}.authority .cert-badge--logo img{padding:10px}}
+/* Contact form layout correction */
+.contact-form form{grid-template-columns:1fr 1fr}
+.contact-form form>h3,.contact-form form>.cf-row,.contact-form form>label,.contact-form form>.btn,.contact-form form>.cf-note{grid-column:1 / -1}
+.contact-form .cf-row{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-form .cf-row label{min-width:0}
+.contact-form .cf-row input,.contact-form .cf-row select{width:100%;box-sizing:border-box}
+@media(max-width:640px){.contact-form form{grid-template-columns:1fr}.contact-form .cf-row{grid-template-columns:1fr}}
