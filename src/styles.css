@@ -909,3 +909,65 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 @media(max-width:900px){.svc-jump{top:76px}}
 .cert-logo{width:76px;height:76px;flex:none;object-fit:contain;mix-blend-mode:multiply}
 @media(max-width:620px){.cert-logo{width:60px;height:60px}}
+/* ===== BLOG PAGE ===== */
+.blog-page{background:#fff;color:var(--ink)}
+.blog-hero .about-copy h1{max-width:13ch}
+.blog-hero-in{grid-template-columns:1.2fr .8fr!important}
+.blog-hero-photo{aspect-ratio:4/5;max-height:520px;width:100%;border-radius:28px;background:url('/assets/june-coach.jpg') center 18%/cover;border:1px solid #ffffff2a;box-shadow:0 40px 80px #000a}
+.blog-list{max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,100px) var(--pad)}
+.bcard-hit{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit}
+.bcard{border-radius:26px;background:var(--gray);overflow:hidden;transition:transform .25s,box-shadow .25s;height:100%}
+.bcard:hover{transform:translateY(-4px);box-shadow:0 22px 48px #07295a1f}
+.bcard-img{aspect-ratio:16/10;background-size:cover;background-position:center}
+.bcard-body{padding:26px 28px 28px}
+.bcard-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;font-weight:600;color:#5b6a86}
+.bcard-meta span{background:var(--blue);color:#fff;font-weight:800;font-size:11px;letter-spacing:.1em;padding:4px 9px;border-radius:999px}
+.bcard h3{font-size:clamp(21px,1.9vw,26px);letter-spacing:-.03em;line-height:1.15;margin:14px 0 10px}
+.bcard p{font-size:15.5px;line-height:1.6;color:#33425e;margin:0 0 18px}
+.bcard-more{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--blue);font-size:14px}
+.bcard:hover .bcard-more svg{transform:translateX(3px)}.bcard-more svg{transition:transform .2s}
+.blog-feature{margin-bottom:22px}
+.bcard--feature .bcard-hit{display:grid;grid-template-columns:1.15fr 1fr;background:#05080d;color:#fff;border-radius:30px;overflow:hidden;height:auto}
+.bcard--feature .bcard-img{aspect-ratio:auto;min-height:420px}
+.bcard--feature .bcard-body{padding:clamp(32px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.bcard--feature h3{font-size:clamp(28px,3vw,42px)}
+.bcard--feature p{color:#c5d0e6;font-size:17px}
+.bcard--feature .bcard-meta{color:#93a3c2}
+.bcard--feature .bcard-meta span{background:var(--blue)}
+.bcard--feature .bcard-more{color:#fff}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.blog-news{background:var(--navy);color:#fff;padding:clamp(48px,6vw,80px) var(--pad)}
+.blog-news-in{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.blog-news h2{font-size:clamp(26px,2.6vw,38px);letter-spacing:-.04em;margin-top:12px;line-height:1.1}
+.news--big{display:flex;gap:10px;background:#ffffff1a;border-radius:999px;padding:6px}
+.news--big input{flex:1;background:none;border:0;color:#fff;padding:0 18px;font:inherit;outline:none;min-width:0}
+.news--big input::placeholder{color:#b5c3df}
+.news--big button{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:#fff;color:var(--ink);font-weight:800;padding:14px 22px;cursor:pointer;white-space:nowrap}
+/* post */
+.post{max-width:1320px;margin:0 auto;padding:clamp(48px,6vw,90px) var(--pad) 40px}
+.post-head{max-width:860px;margin:0 auto 36px;text-align:center}
+.post-back{display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:0;margin-bottom:28px;font-weight:700;color:var(--blue);cursor:pointer;font-size:14px}
+.post-head h1{font-size:clamp(32px,4.4vw,60px);letter-spacing:-.045em;line-height:1.04;margin:14px 0 18px}
+.post-meta{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;font-size:14px;color:#5b6a86;font-weight:600}
+.post-meta span{display:inline-flex;align-items:center;gap:6px}
+.post-cover{aspect-ratio:21/9;border-radius:28px;background-size:cover;background-position:center;box-shadow:0 30px 60px #07295a1f;margin-bottom:clamp(36px,5vw,64px)}
+.post-body{max-width:740px;margin:0 auto}
+.post-body>p{font-size:clamp(17px,1.3vw,19.5px);line-height:1.8;color:#26334d;margin:0 0 22px}
+.post-body>p:first-child{font-size:clamp(19px,1.5vw,22px);color:var(--ink)}
+.post-body>p:first-child:first-letter{float:left;font-size:3.4em;line-height:.86;padding:6px 10px 0 0;font-weight:800;color:var(--blue)}
+.post-body strong{color:var(--ink);font-weight:800}
+.post-video{margin:34px 0;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 24px 50px #07295a26}
+.post-video iframe{width:100%;height:100%;border:0}
+.post-fblive{display:inline-flex;align-items:center;gap:8px;margin:6px 0 28px;font-weight:800;color:var(--blue)}
+.post-share{display:flex;align-items:center;gap:12px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#5b6a86}
+.post-share a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gray);color:var(--ink)}
+.post-share a:hover{background:var(--blue);color:#fff}
+.post-cta{margin:44px 0 0;background:var(--gray);border-radius:26px;padding:32px}
+.post-cta p{font-size:19px;font-weight:700;line-height:1.45;margin:0 0 20px}
+.blog-more{background:var(--gray);padding:clamp(56px,7vw,96px) var(--pad)}
+.blog-more-in{max-width:1320px;margin:0 auto}
+.blog-more h2{font-size:clamp(28px,3vw,42px);letter-spacing:-.04em;margin-bottom:28px}
+.blog-404{min-height:60vh;display:grid;place-content:center;text-align:center;gap:10px;padding:80px 20px}
+@media(max-width:1000px){.blog-grid{grid-template-columns:1fr 1fr}.bcard--feature .bcard-hit{grid-template-columns:1fr}.bcard--feature .bcard-img{min-height:0;aspect-ratio:16/10}.blog-news-in{grid-template-columns:1fr}}
+@media(max-width:900px){.blog-hero-in{grid-template-columns:1fr!important}.blog-hero-photo{max-width:380px;aspect-ratio:1}}
+@media(max-width:640px){.blog-grid{grid-template-columns:1fr}.post-cover{aspect-ratio:4/3;border-radius:20px}.news--big{flex-direction:column;border-radius:24px}.news--big input{padding:14px 14px}.post-cta{padding:24px}}
