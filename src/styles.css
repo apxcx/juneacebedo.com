@@ -87,7 +87,7 @@ p{text-wrap:pretty}
 .portrait-banner{position:relative;height:460px;overflow:hidden;background:#0b1220}
 .pb-photo{position:absolute;inset:0;background:url('/assets/portrait.jpg') center 22%/cover;filter:saturate(.9)}
 .pb-shade{position:absolute;inset:0;background:linear-gradient(90deg,#05080dd0,#05080d70 45%,#05080d30),linear-gradient(0deg,#05080d 0%,transparent 40%)}
-.pb-copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;color:#fff;padding:20px 6%}
+.pb-copy{position:absolute;inset:0;width:100%;max-width:var(--page-max);margin:0 auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;color:#fff;padding:20px var(--pad)}
 .pb-copy h2{font-size:clamp(34px,4.6vw,64px);max-width:620px;text-shadow:0 2px 30px #000a}
 .pb-copy p{color:#d6dde8;margin:16px 0 28px;max-width:460px}
 
