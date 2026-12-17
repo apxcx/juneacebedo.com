@@ -59,7 +59,7 @@ export default function AboutPage({onBook}:{onBook:(s:ModalState)=>void}){
       </div>
     </section>
 
-    <section className="about-story">
+    <section className="about-story" id="about-story">
       <Reveal className="about-intro"><p className="about-lead">For most of my life, success wasn’t something I understood. This is how I found it, and what it can mean for you.</p></Reveal>
       {chapters.map(ch=><Reveal key={ch.key} className="chapter">
         <div className="chapter-n">{ch.n}</div>

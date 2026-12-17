@@ -65,8 +65,8 @@ export const articles = [
 ];
 
 export const footerCols = [
-  {head:'Programs', links:[['One-on-One Coaching','#coaching'],['Power2Change Seminar','#events']]},
-  {head:'Certifications', links:[['NLP Practitioner','#services'],['3-in-1 Practitioner','#services'],['4-in-1 Master Practitioner','#services'],['Mind Unlocked Consultancy','#services']]},
-  {head:'About Dr. June', links:[['His Story','#about'],['Client Results','#results']]},
-  {head:'Resources', links:[['Latest Insights','#blog'],['Watch Videos','#watch'],['All Blog Articles','#blog']]},
+  {head:'Programs', links:[['One-on-One Coaching','/services#svc-coaching'],['Power2Change Seminar','/services#svc-power2change']]},
+  {head:'Certifications', links:[['NLP Practitioner','/services#svc-practitioner'],['3-in-1 Practitioner','/services#svc-three-in-one'],['4-in-1 Master Practitioner','/services#svc-master'],['Mind Unlocked Consultancy','/services#svc-mind-unlocked']]},
+  {head:'About Dr. June', links:[['His Story','/about#about-story'],['Client Results','/#results']]},
+  {head:'Resources', links:[['Latest Insights','/#blog'],['Watch Videos','/#watch'],['All Blog Articles','/blog']]},
 ];
