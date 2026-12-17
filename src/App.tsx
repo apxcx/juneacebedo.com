@@ -6,7 +6,6 @@ import {Results, EventBanner, Coaching, Catalog, Insights, VideoSection, FinalCt
 import AboutPage from './components/AboutPage';
 import ServicesPage from './components/ServicesPage';
 import {BlogIndex, BlogPost} from './components/BlogPage';
-import LogoMarquee from './components/LogoMarquee';
 import ContactPage from './components/ContactPage';
 import {Modal, type ModalState, scrollToId} from './components/ui';
 import {usePath, goSection, takeScroll} from './router';
@@ -45,7 +44,6 @@ export default function App(){
           <PillarSplit/>
           <CoachingAdvice onBook={()=>book({kind:'clarity'})}/>
           <AuthorityBlue/>
-          <LogoMarquee/>
           <StoryBlock/>
           <Results/>
           <EventBanner onBook={book}/>
