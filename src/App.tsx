@@ -8,9 +8,11 @@ import ServicesPage from './components/ServicesPage';
 import {Modal, type ModalState, scrollToId} from './components/ui';
 import {usePath, goSection, takeScroll} from './router';
 import {CalendarDays} from 'lucide-react';
+import {bookingUrl} from './data/juneAcebedoData';
 
 export default function App(){
   const [modal,setModal]=useState<ModalState>(null);
+  const book=(s:ModalState)=>{ if(s&&s.kind==='clarity'){ window.open(bookingUrl,'_blank','noopener'); return; } setModal(s); };
   const path=usePath();
   const clean=path.replace(/\/+$/,'');
   const about=clean==='/about';const services=clean==='/services';const sub=about||services;
@@ -24,30 +26,30 @@ export default function App(){
     if(id){[60,400,900,1500,2200].forEach(t=>setTimeout(()=>scrollToId(id,true),t));if(document.readyState!=='complete')window.addEventListener('load',()=>setTimeout(()=>scrollToId(id,true),50),{once:true});}
   },[sub,about,path]);
   return <>
-    <Nav page={sub?(about?'about':'services'):'home'} onBook={()=>setModal({kind:'clarity'})} onInquire={name=>setModal({kind:'program',name})}/>
+    <Nav page={sub?(about?'about':'services'):'home'} onBook={()=>book({kind:'clarity'})} onInquire={name=>setModal({kind:'program',name})}/>
     <motion.div key={sub?clean:'home'} initial={{opacity:0}} animate={{opacity:1}} transition={{duration:.3}}>
     {about
-      ? <AboutPage onBook={setModal}/>
-      : services ? <ServicesPage onBook={setModal}/>
+      ? <AboutPage onBook={book}/>
+      : services ? <ServicesPage onBook={book}/>
       : <main>
-          <Hero onBook={setModal}/>
+          <Hero onBook={book}/>
           <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>
           <PortraitBanner/>
           <PillarSplit/>
-          <CoachingAdvice onBook={()=>setModal({kind:'clarity'})}/>
+          <CoachingAdvice onBook={()=>book({kind:'clarity'})}/>
           <AuthorityBlue/>
           <StoryBlock/>
           <Results/>
-          <EventBanner onBook={setModal}/>
-          <Coaching onBook={setModal}/>
+          <EventBanner onBook={book}/>
+          <Coaching onBook={book}/>
           <Catalog onInquire={name=>setModal({kind:'program',name})}/>
           <Insights/>
           <VideoSection/>
-          <FinalCta onBook={setModal}/>
+          <FinalCta onBook={book}/>
         </main>}
     </motion.div>
-    <Footer goTo={sub?goSection:undefined} onBook={setModal}/>
+    <Footer goTo={sub?goSection:undefined} onBook={book}/>
     <AnimatePresence>{modal&&<Modal state={modal} close={()=>setModal(null)}/>}</AnimatePresence>
-    <button className="sticky-cta" onClick={()=>setModal({kind:'clarity'})}><CalendarDays size={16}/> Book a clarity session</button>
+    <a className="sticky-cta" href={bookingUrl} target="_blank" rel="noreferrer"><CalendarDays size={16}/> Book a clarity session</a>
   </>;
 }

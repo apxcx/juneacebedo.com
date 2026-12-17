@@ -3,6 +3,7 @@ import {AnimatePresence, motion} from 'framer-motion';
 import {Menu, X, ArrowRight, ChevronDown, CalendarDays} from 'lucide-react';
 import {scrollToId} from './ui';
 import {navigate, goHome, goSection} from '../router';
+import {bookingUrl} from '../data/juneAcebedoData';
 import {catalog} from '../data/juneAcebedoData';
 
 const links:[string,string][]=[['Home','top'],['About Me','about'],['Our Services','services'],['Blog','blog'],['Contact Us','contact']];
@@ -32,13 +33,13 @@ export default function Nav({onBook,onInquire,page='home'}:{onBook:()=>void;onIn
             </li>
           : <li key={id}>{id==='about'?<button className={page==='about'?'active':''} onClick={()=>page==='about'?window.scrollTo({top:0,behavior:'smooth'}):navigate('/about')}>{l}</button>:<button onClick={()=>go(id)}>{l}</button>}</li>)}
       </ul>
-      <button className="btn white small nav-cta" onClick={onBook}>Book clarity session</button>
+      <a className="btn white small nav-cta" href={bookingUrl} target="_blank" rel="noreferrer">Book clarity session</a>
       <button className="burger" aria-label="Open menu" onClick={()=>setOpen(true)}><Menu size={26}/></button>
     </header>
     <AnimatePresence>{open&&<motion.aside className="drawer" initial={{x:'100%'}} animate={{x:0}} exit={{x:'100%'}} transition={{duration:.3}}>
       <div className="drawer-top"><img src="/assets/june-story.png" alt="June Acebedo"/><button className="burger" aria-label="Close menu" onClick={()=>setOpen(false)}><X size={26}/></button></div>
       {links.map(([l,id])=><button key={id} className="drawer-link" onClick={()=>id==='about'?navigate('/about'):id==='services'?navigate('/services'):go(id)}>{l}<ArrowRight size={20}/></button>)}
-      <button className="btn white" onClick={()=>{setOpen(false);onBook()}}><CalendarDays size={16}/> Book a clarity session</button>
+      <a className="btn white" href={bookingUrl} target="_blank" rel="noreferrer"><CalendarDays size={16}/> Book a clarity session</a>
     </motion.aside>}</AnimatePresence>
   </>;
 }
