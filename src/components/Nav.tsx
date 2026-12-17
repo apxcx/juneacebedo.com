@@ -16,7 +16,7 @@ export default function Nav({onBook,onInquire,page='home'}:{onBook:()=>void;onIn
   const go=(id:string)=>{
     setOpen(false);setDrop(false);
     if(page==='home'){ if(window.location.hash) history.replaceState(null,'','/'); if(id==='top'){window.scrollTo({top:0,behavior:'smooth'})} else scrollToId(id); return; }
-    if(id==='top'){ window.scrollTo({top:0,behavior:'smooth'}); return; }
+    if(id==='top'){ navigate('/'); return; }
     goSection(id);
   };
   return <>
