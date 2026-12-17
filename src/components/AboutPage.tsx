@@ -2,7 +2,7 @@ import {motion} from 'framer-motion';
 import {ArrowRight, Check, CalendarDays} from 'lucide-react';
 import {Reveal, type ModalState} from './ui';
 import {goHome, navigate} from '../router';
-import {certifications} from '../data/juneAcebedoData';
+import {bookingUrl, certifications} from '../data/juneAcebedoData';
 
 const chapters = [
   {
@@ -105,7 +105,7 @@ export default function AboutPage({onBook}:{onBook:(s:ModalState)=>void}){
     <section className="about-org">
       <Reveal><span className="eyebrow blue">For organizations</span><h2>This isn’t only for individuals. It works for organizations too.</h2>
         <p>Imagine a thriving organization where all your employees are content, happy, and at the same time super productive. What would that do for you, or for your organization?</p>
-        <button className="btn blue" onClick={()=>onBook({kind:'program',name:'Mind Unlocked Training & Consultancy'})}>Talk to Dr. June about your team</button></Reveal>
+        <a className="btn blue" href={bookingUrl} target="_blank" rel="noreferrer">Talk to Dr. June about your team</a></Reveal>
     </section>
 
     <section className="about-cta">

@@ -1,6 +1,6 @@
 import {useRef, useState} from 'react';
 import {ArrowRight, ArrowUpRight, CalendarDays, MapPin, Mail} from 'lucide-react';
-import {stats, clients, catalog, featuredArticle, articles, footerCols} from '../data/juneAcebedoData';
+import {bookingUrl, stats, clients, catalog, featuredArticle, articles, footerCols} from '../data/juneAcebedoData';
 import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
 import {navigate} from '../router';
 
@@ -21,7 +21,7 @@ export function EventBanner({onBook}:{onBook:P}){
     <Reveal className="ev-head"><h2>Become unshakeable</h2><p>Join an upcoming seminar or certification to break through limiting beliefs.</p></Reveal>
     <div className="ev-bar"><b>Featured seminar</b></div>
     <Reveal className="ev-card"><div className="ev-img"/><div className="ev-shade"/>
-      <div className="ev-txt"><span className="eyebrow light">DR. JUNE ACEBEDO</span><h3>Create life<br/>according to your terms</h3><p>Power2Change: a 2-day live life transformation seminar.</p><button className="btn white" onClick={()=>onBook({kind:'program',name:'Power2Change Seminar'})}>Reserve your seat</button></div>
+      <div className="ev-txt"><span className="eyebrow light">DR. JUNE ACEBEDO</span><h3>Create life<br/>according to your terms</h3><p>Power2Change: a 2-day live life transformation seminar.</p><a className="btn white" href={bookingUrl} target="_blank" rel="noreferrer">Reserve your seat</a></div>
       <span className="ev-badge">POWER2CHANGE</span>
     </Reveal>
   </section>;
