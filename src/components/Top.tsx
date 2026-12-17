@@ -6,6 +6,8 @@ import {Arrows, Reveal, scrollToId, type ModalState} from './ui';
 
 type P=(m:ModalState)=>void;
 
+const logoSrc:Record<string,string>={'ABNLP':'logo-abnlp.png','TLT':'logo-tlt.png','ABH':'logo-abh.png','NLP Coach':'lg-coach.png'};
+
 export function Hero({onBook}:{onBook:P}){
   return <section className="hero" id="top">
     <div className="hero-photo"/><div className="hero-shade"/><img className="hero-subject" src="/assets/june-cutout.webp" alt="Dr. June Acebedo"/>
@@ -74,7 +76,7 @@ export function AuthorityBlue(){
         </div>
       </Reveal>
     </div>
-    <div className="certs">{certifications.map(c=><div className="cert" key={c.abbr}><span className="cert-badge">{c.abbr}</span><div><b>{c.name}</b><span>{c.role}</span></div></div>)}</div>
+    <div className="certs">{certifications.map(c=><div className="cert" key={c.abbr}><span className="cert-badge cert-badge--logo"><img src={'/assets/'+logoSrc[c.abbr]} alt={c.abbr} loading="lazy"/></span><div><b>{c.name}</b><span>{c.role}</span></div></div>)}</div>
   </section>;
 }
 
