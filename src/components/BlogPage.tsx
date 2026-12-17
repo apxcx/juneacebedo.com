@@ -71,7 +71,7 @@ export function BlogPost({slug,onBook}:{slug:string;onBook:(s:ModalState)=>void}
   const p=getPost(slug);
   if(!p) return <BlogNotFound/>;
   const others=posts.filter(o=>o.slug!==p.slug).slice(0,3);
-  const share=encodeURIComponent('https://juneacebedo.com/blog/'+p.slug);
+  const share=encodeURIComponent(window.location.origin+'/blog/'+p.slug);
   return <main className="blog-page">
     <article className="post">
       <div className="post-head">

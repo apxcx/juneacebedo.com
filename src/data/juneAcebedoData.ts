@@ -1,6 +1,4 @@
 export const bookingUrl = 'https://calendly.com/jqacebedo/60min';
-export const officialUrl = 'https://juneacebedo.com/';
-
 export const heroCard = {label:'NEXT STEP', title:'POWER2CHANGE', sub:'Life Transformation Seminar', image:'/assets/p2c-1.jpg'};
 
 export const featured = [
@@ -58,17 +56,17 @@ export const featuredArticle = {
   title:'How NLP Helped Dr. PJ Ponciano Find Clarity In His Life',
   excerpt:'We all want success in our life right? We always think that it might be the next idea that will take us there. But we often forget that sometimes, the idea is already inside us.',
   image:'/assets/placeholder-thumb.svg',
-  href:'https://juneacebedo.com/how-nlp-helped-dr-pj-ponciano-find-clarity-in-his-life/',
+  href:'/blog/how-nlp-helped-dr-pj-ponciano-find-clarity-in-his-life',
 };
 export const articles = [
-  {title:'How NLP Helped Dr. Mayella Overcome Tragedy', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/how-nlp-helped-dr-mayella-overcome-tragedy/'},
-  {title:'Power2Change Life Transformation Seminar', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/power2change-seminar/'},
-  {title:'Browse every article on the official journal', image:'/assets/placeholder-thumb.svg', href:'https://juneacebedo.com/'},
+  {title:'How NLP Helped Dr. Mayella Overcome Tragedy', image:'/assets/placeholder-thumb.svg', href:'/blog/how-nlp-helped-dr-mayella-overcome-tragedy'},
+  {title:'Power2Change Life Transformation Seminar', image:'/assets/placeholder-thumb.svg', href:'/blog/power2change-seminar'},
+  {title:'Browse every article on the journal', image:'/assets/placeholder-thumb.svg', href:'/blog'},
 ];
 
 export const footerCols = [
   {head:'Programs', links:[['One-on-One Coaching','#coaching'],['Power2Change Seminar','#events']]},
   {head:'Certifications', links:[['NLP Practitioner','#services'],['3-in-1 Practitioner','#services'],['4-in-1 Master Practitioner','#services'],['Mind Unlocked Consultancy','#services']]},
   {head:'About Dr. June', links:[['His Story','#about'],['Client Results','#results']]},
-  {head:'Resources', links:[['Latest Insights','#blog'],['Watch Videos','#watch'],['Official Site','https://juneacebedo.com/']]},
+  {head:'Resources', links:[['Latest Insights','#blog'],['Watch Videos','#watch'],['All Blog Articles','#blog']]},
 ];
