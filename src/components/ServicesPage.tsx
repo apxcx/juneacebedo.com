@@ -123,7 +123,7 @@ const services:Svc[] = [
       'Mind Unlocked brings Neuro-Linguistic Programming training and consultancy to companies and groups, so the same tools that changed the lives of my clients can work for your team.',
     ],
     facts:['Training & consultancy','For companies and teams'],
-    photo:'/assets/cert4.jpg', cta:'Talk to Dr. June about your team',
+    photo:'/assets/placeholder-mind-unlocked.svg', cta:'Talk to Dr. June about your team',
   },
 ];
 
