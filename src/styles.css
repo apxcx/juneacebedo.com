@@ -1046,3 +1046,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .svc-portrait{background-image:url('/assets/placeholder-services.svg')}
 .blog-hero-photo{background-image:url('/assets/placeholder-blog.svg')}
 .contact-portrait{background-image:url('/assets/placeholder-contact.svg')}
+/* Remove temporary hero artwork from inner pages */
+.svc-hero .about-hero-in,.blog-hero .about-hero-in,.contact-hero .about-hero-in{grid-template-columns:1fr!important}
+.svc-hero .svc-portrait,.blog-hero .blog-hero-photo,.contact-hero .contact-portrait{display:none}
+.svc-hero .about-copy,.blog-hero .about-copy,.contact-hero .about-copy{max-width:760px}
