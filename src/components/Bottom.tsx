@@ -87,10 +87,10 @@ export function FinalCta({onBook}:{onBook:P}){
   </section>;
 }
 
-export function Footer({onBook}:{onBook:P}){
+export function Footer({onBook,goTo=scrollToId}:{onBook:P;goTo?:(id:string)=>void}){
   return <footer className="footer" id="contact">
     <div className="foot-grid">
-      {footerCols.map(col=><div key={col.head}><b>{col.head}</b>{col.links.map(([l,h])=>h.startsWith('#')?<button key={l} onClick={()=>scrollToId(h.slice(1))}>{l}</button>:<a key={l} href={h} target="_blank" rel="noreferrer">{l}</a>)}</div>)}
+      {footerCols.map(col=><div key={col.head}><b>{col.head}</b>{col.links.map(([l,h])=>h.startsWith('#')?<button key={l} onClick={()=>goTo(h.slice(1))}>{l}</button>:<a key={l} href={h} target="_blank" rel="noreferrer">{l}</a>)}</div>)}
       <div className="foot-contact">
         <div><MapPin size={16}/> No. 56 Quezon St., Arevalo, Iloilo City</div>
         <a href="mailto:juneacebedo@juneacebedo.com"><Mail size={16}/> juneacebedo@juneacebedo.com</a>
