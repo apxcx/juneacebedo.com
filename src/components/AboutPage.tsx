@@ -32,6 +32,7 @@ const chapters = [
   },
 ];
 
+const logos:Record<string,string>={'ABNLP':'abnlp','TLT':'tlt','ABH':'abh','NLP Coach':'nlpcoach'};
 const turned = [
   'My income increased year to year.',
   'My relationship with my family became better.',
@@ -94,7 +95,7 @@ export default function AboutPage({onBook}:{onBook:(s:ModalState)=>void}){
 
     <section className="about-creds">
       <Reveal className="about-head"><span className="eyebrow blue">Credentials</span><h2>Certified by the boards that set the standard.</h2></Reveal>
-      <div className="certs about-certs">{certifications.map(c=><div className="cert" key={c.abbr}><span className="cert-badge">{c.abbr}</span><div><b>{c.name}</b><span>{c.role}</span></div></div>)}</div>
+      <div className="certs about-certs">{certifications.map(c=><div className="cert" key={c.abbr}>{logos[c.abbr]?<img className="cert-logo" src={`/assets/logo-${logos[c.abbr]}.png`} alt={c.abbr} loading="lazy"/>:<span className="cert-badge">{c.abbr}</span>}<div><b>{c.name}</b><span>{c.role}</span></div></div>)}</div>
       <Reveal className="creds-note">
         <p>I’m currently in the 5-year Master NLP Trainer Program together with select NLP Trainers worldwide, and I’m the only Filipino Certified NLP Trainer from the Philippines certified by the American Board of Neuro-Linguistic Programming.</p>
         <p>I’m also the first and only Filipino Certified Time Line Therapy® Trainer, a Certified NLP Coach Trainer, and a Certified Hypnotherapy Trainer.</p>

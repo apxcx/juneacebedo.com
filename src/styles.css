@@ -907,3 +907,5 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .svc-jump{top:84px}
 .svc-anchor{scroll-margin-top:150px}
 @media(max-width:900px){.svc-jump{top:76px}}
+.cert-logo{width:76px;height:76px;flex:none;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:620px){.cert-logo{width:60px;height:60px}}
