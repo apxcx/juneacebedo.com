@@ -23,15 +23,11 @@ export default function Nav({onBook,onInquire,page='home'}:{onBook:()=>void;onIn
     <header className={'nav'+(solid?' nav--solid':'')}>
       <a className="brand" href="/" onClick={e=>{e.preventDefault(); if(page==='home'){window.scrollTo({top:0,behavior:'smooth'})} else navigate('/')}} aria-label="June Acebedo home"><span className="brand-name">June Acebedo</span></a>
       <ul className="nav-links">
-        {links.map(([l,id])=>id==='services'
-          ? <li key={id} ref={box} className="has-drop" onMouseEnter={()=>setDrop(true)} onMouseLeave={()=>setDrop(false)}>
-              <button className={drop?'on':''} aria-expanded={drop} aria-haspopup="true" onClick={()=>setDrop(d=>!d)}>{l}<ChevronDown size={15}/></button>
-              <AnimatePresence>{drop&&<motion.div className="drop" initial={{opacity:0,y:8}} animate={{opacity:1,y:0}} exit={{opacity:0,y:6}} transition={{duration:.18}}>
-                {services.map(s=><button key={s} onClick={()=>{setDrop(false);onInquire(s)}}>{s}</button>)}
-                <button className="drop-all" onClick={()=>{setOpen(false);setDrop(false);navigate('/services')}}>See all services <ArrowRight size={14}/></button>
-              </motion.div>}</AnimatePresence>
-            </li>
-          : <li key={id}>{id==='about'?<button className={page==='about'?'active':''} onClick={()=>page==='about'?window.scrollTo({top:0,behavior:'smooth'}):navigate('/about')}>{l}</button>:<button onClick={()=>go(id)}>{l}</button>}</li>)}
+        {links.map(([l,id])=>id==='about'
+          ? <li key={id}><button className={page==='about'?'active':''} onClick={()=>page==='about'?window.scrollTo({top:0,behavior:'smooth'}):navigate('/about')}>{l}</button></li>
+          : id==='services'
+          ? <li key={id}><button className={page==='services'?'active':''} onClick={()=>page==='services'?window.scrollTo({top:0,behavior:'smooth'}):navigate('/services')}>{l}</button></li>
+          : <li key={id}><button onClick={()=>go(id)}>{l}</button></li>)}
       </ul>
       <a className="btn white small nav-cta" href={bookingUrl} target="_blank" rel="noreferrer">Book clarity session</a>
       <button className="burger" aria-label="Open menu" onClick={()=>setOpen(true)}><Menu size={26}/></button>
