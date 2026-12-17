@@ -19,6 +19,7 @@ export function goSection(id:string){
   if(id==='about') return navigate('/about');
   if(id==='services') return navigate('/services');
   if(id==='blog') return navigate('/blog');
+  if(id==='contact') return navigate('/contact');
   goHome(id);
 }
 export function navigate(to:string){

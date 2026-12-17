@@ -7,6 +7,7 @@ import AboutPage from './components/AboutPage';
 import ServicesPage from './components/ServicesPage';
 import {BlogIndex, BlogPost} from './components/BlogPage';
 import LogoMarquee from './components/LogoMarquee';
+import ContactPage from './components/ContactPage';
 import {Modal, type ModalState, scrollToId} from './components/ui';
 import {usePath, goSection, takeScroll} from './router';
 import {CalendarDays} from 'lucide-react';
@@ -17,13 +18,13 @@ export default function App(){
   const book=(s:ModalState)=>{ if(s&&s.kind==='clarity'){ window.open(bookingUrl,'_blank','noopener'); return; } setModal(s); };
   const path=usePath();
   const clean=path.replace(/\/+$/,'');
-  const about=clean==='/about';const services=clean==='/services';const blog=clean==='/blog'||clean.startsWith('/blog/');const sub=about||services||blog;
+  const about=clean==='/about';const services=clean==='/services';const blog=clean==='/blog'||clean.startsWith('/blog/');const contact=clean==='/contact';const sub=about||services||blog||contact;
   const postSlug=clean.startsWith('/blog/')?clean.slice(6):null;
-  const view: 'home'|'about'|'services'|'blog'=about?'about':services?'services':blog?'blog':'home';
+  const view: 'home'|'about'|'services'|'blog'|'contact'=about?'about':services?'services':blog?'blog':contact?'contact':'home';
   useEffect(()=>{
     const id=takeScroll() ?? (window.location.hash?window.location.hash.slice(1):null);
     if(sub){const h=window.location.hash.slice(1);window.scrollTo(0,0);
-      document.title={about:'About Dr. June Acebedo | NLP Master Trainer & Master Coach',services:'Our Services | Dr. June Acebedo, NLP Master Trainer & Master Coach'}[view as 'about'|'services'] ?? 'Blog | Dr. June Acebedo, NLP Master Trainer & Master Coach';
+      document.title={about:'About Dr. June Acebedo | NLP Master Trainer & Master Coach',services:'Our Services | Dr. June Acebedo, NLP Master Trainer & Master Coach',blog:'Blog | Dr. June Acebedo, NLP Master Trainer & Master Coach',contact:'Contact | Dr. June Acebedo, NLP Master Trainer & Master Coach'}[view as 'about'|'services'|'blog'|'contact'] ?? 'June Acebedo';
       if(h){[80,400,1000,1800].forEach(t=>setTimeout(()=>scrollToId(h,true,160),t));}
       return;}
     document.title='June Acebedo | NLP Master Trainer & Master Coach';
@@ -36,6 +37,7 @@ export default function App(){
       ? <AboutPage onBook={book}/>
       : services ? <ServicesPage onBook={book}/>
       : blog ? (postSlug? <BlogPost slug={postSlug} onBook={book}/> : <BlogIndex onBook={book}/>)
+      : contact ? <ContactPage onBook={book}/>
       : <main>
           <Hero onBook={book}/>
           <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>
