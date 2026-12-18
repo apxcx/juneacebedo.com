@@ -1261,3 +1261,37 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
   /* Keep the face clear of the CTA while showing only the chest-level crop. */
   .hero-subject{height:100%;top:190px;bottom:auto}
 }
+
+/* Uniform desktop canvas: every major full-bleed section gets a 1500px content box. */
+@media(min-width:1501px){
+  .dark-section,
+  .pillars,
+  .advice,
+  .story,
+  .results,
+  .events,
+  .coaching,
+  .catalog,
+  .insights,
+  .videos{
+    padding-left:calc((100vw - var(--page-max))/2);
+    padding-right:calc((100vw - var(--page-max))/2);
+  }
+}
+
+/* Fluid gutters below the desktop canvas keep every section responsive. */
+@media(max-width:1500px){
+  .dark-section,
+  .pillars,
+  .advice,
+  .story,
+  .results,
+  .events,
+  .coaching,
+  .catalog,
+  .insights,
+  .videos{
+    padding-left:var(--pad);
+    padding-right:var(--pad);
+  }
+}
