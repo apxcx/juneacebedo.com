@@ -2,10 +2,10 @@ import {useEffect, useRef, useState, type ReactNode, type MouseEvent} from 'reac
 import {motion, useInView, useMotionValue, useSpring, useTransform, animate, type HTMLMotionProps} from 'framer-motion';
 
 export const BG = {
-  hero:  {webm:'/manus-storage/public/hero-bg_ae172dbe.webm',  mp4:'/manus-storage/public/hero-bg_4f3e8e5d.mp4',  poster:'/manus-storage/public/hero-poster_ecdf0211.jpg'},
-  coach: {webm:'/manus-storage/public/coach-bg_08920d0f.webm', mp4:'/manus-storage/public/coach-bg_39d171db.mp4', poster:'/manus-storage/public/coach-poster_8a71334d.jpg'},
-  final: {webm:'/manus-storage/public/final-bg_20618e2d.webm', mp4:'/manus-storage/public/final-bg_a17155fa.mp4', poster:'/manus-storage/public/final-poster_73bf7233.jpg'},
-  banner:{webm:'/manus-storage/public/banner-bg_14fc944f.webm',mp4:'/manus-storage/public/banner-bg_39840ab4.mp4',poster:'/manus-storage/public/banner-poster_a21f9a28.jpg'},
+  hero:  {webm:'/generated/hero-bg.webm',  mp4:'/generated/hero-bg.mp4',  poster:'/generated/hero-poster.jpg'},
+  coach: {webm:'/generated/coach-bg.webm', mp4:'/generated/coach-bg.mp4', poster:'/generated/coach-poster.jpg'},
+  final: {webm:'/generated/final-bg.webm', mp4:'/generated/final-bg.mp4', poster:'/generated/final-poster.jpg'},
+  banner:{webm:'/generated/banner-bg.webm',mp4:'/generated/banner-bg.mp4',poster:'/generated/banner-poster.jpg'},
 };
 
 export const reduced = () =>

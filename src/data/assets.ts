@@ -1,3 +1,3 @@
-/* Managed storage assets generated for the editorial portrait frames. */
-export const PORTRAIT_HERO = '/manus-storage/public/async-images/uWDy0rztrzNPYRlxZanByS/image-2.webp';
-export const PORTRAIT_EDITORIAL = '/manus-storage/public/async-images/uWDy0rztrzNPYRlxZanByS/image-1.webp';
+/* Bundled assets: use relative public paths so Cloudflare Workers can serve them. */
+export const PORTRAIT_HERO = '/generated/june-hero.webp';
+export const PORTRAIT_EDITORIAL = '/generated/june-editorial.webp';
