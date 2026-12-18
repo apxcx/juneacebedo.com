@@ -1210,3 +1210,21 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .pb-photo,.pb-shade,.final-photo,.final-shade{position:absolute;inset:0}
 .pb-shade{z-index:1}
 @media(prefers-reduced-motion:reduce){.auth-progress i{animation:none;transform:none}}
+
+
+/* Preview edits: zoom the bundled portrait to a natural half-body crop. */
+@media(min-width:901px){
+  .hero-subject{height:112%;bottom:-12%}
+}
+@media(max-width:900px){
+  .hero-subject{height:62%;bottom:52px}
+}
+
+/* Preview edit: use a landscape image rather than a portrait banner background. */
+.pb-photo{
+  background:url('/assets/hero-bg.jpg') center center/cover no-repeat!important;
+  animation:none!important;
+}
+.pb-photo:after{
+  background:linear-gradient(90deg,#07295ae8 18%,#07295a99 58%,#07295a33 100%)!important;
+}

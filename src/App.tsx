@@ -10,7 +10,7 @@ import ContactPage from './components/ContactPage';
 import {Modal, type ModalState, scrollToId} from './components/ui';
 import {usePath, goSection, takeScroll} from './router';
 import {CalendarDays} from 'lucide-react';
-import {ScrollProgress, Ticker, useAutoReveal} from './components/Motion';
+import {ScrollProgress, useAutoReveal} from './components/Motion';
 import {bookingUrl} from './data/juneAcebedoData';
 
 export default function App(){
@@ -42,7 +42,6 @@ export default function App(){
       : contact ? <ContactPage onBook={book}/>
       : <main>
           <Hero onBook={book}/>
-          <Ticker items={['Mindset','Self-Mastery','Leadership','Career & Business','Relationships','Emotional Freedom','Fulfillment']}/>
           <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>
           <PortraitBanner/>
           <PillarSplit/>
