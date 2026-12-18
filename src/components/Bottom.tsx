@@ -31,9 +31,8 @@ export function EventBanner({onBook}:{onBook:P}){
 export function Coaching({onBook}:{onBook:P}){
   return <section className="coaching" id="coaching">
     <MotionBg variant="coach" className="coach-motion" opacity={.6}/>
-    <div className="coach-head"><span className="badge">1-ON-1 COACHING</span><Reveal><h2>Expert guidance for your path</h2></Reveal></div>
-    <div className="coach-split">
-      <Reveal className="coach-copy"><div className="mini-stats"><div><b>3-Step</b><span>Process</span></div><div><b>1-on-1</b><span>Private sessions</span></div></div>
+    <div className="coach-layout">
+      <Reveal className="coach-copy"><span className="badge">1-ON-1 COACHING</span><h2>Expert guidance<br className="coach-title-break"/> for your path</h2><div className="mini-stats"><div><b>3-Step</b><span>Process</span></div><div><b>1-on-1</b><span>Private sessions</span></div></div>
         <p>One-on-One Performance Coaching is a limited-slot program for people who want to break free from what has been stopping them. Book a 60-minute clarity session with Dr. Acebedo and decide your next step together.</p>
         <div className="coach-btns"><button className="btn white" onClick={()=>onBook({kind:'clarity'})}>Book clarity session</button><button className="btn outline" onClick={()=>scrollToId('about')}>How it works</button></div></Reveal>
       <Reveal className="coach-photo"><Tilt max={5}><img src="/assets/p2c-2.jpg" alt="Coaching session in progress"/></Tilt></Reveal>
