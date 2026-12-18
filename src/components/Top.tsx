@@ -15,46 +15,18 @@ const ease=[0.2,0.7,0.2,1] as const;
 const rise=(d:number)=>({initial:{opacity:0,y:26},animate:{opacity:1,y:0},transition:{duration:.7,delay:d,ease}});
 
 export function Hero({onBook}:{onBook:P}){
-  const mx=useMotionValue(0), my=useMotionValue(0);
-  const sx=useSpring(mx,{stiffness:70,damping:20}), sy=useSpring(my,{stiffness:70,damping:20});
-  const rotY=useTransform(sx,[-1,1],[-7,7]), rotX=useTransform(sy,[-1,1],[5,-5]);
-  const onMove=(e:React.MouseEvent<HTMLElement>)=>{ if(reduced()) return; const r=e.currentTarget.getBoundingClientRect(); mx.set((e.clientX-r.left)/r.width*2-1); my.set((e.clientY-r.top)/r.height*2-1); };
-  const reset=()=>{ mx.set(0); my.set(0); };
-  return <section className="hero" id="top" onMouseMove={onMove} onMouseLeave={reset}>
-    <MotionBg variant="hero" className="hero-motion" opacity={.9}/>
-    <div className="hero-aurora" aria-hidden="true"><i/><i/><i/></div>
-    <div className="hero-grid">
+  return <section className="hero" id="top">
+    <div className="hero-photo"/><div className="hero-shade"/><img className="hero-subject" src={PORTRAIT_HERO} alt="Dr. June Acebedo"/>
+    <div className="hero-inner">
       <div className="hero-copy">
-        <motion.span className="hero-eyebrow" {...rise(.05)}><i className="live-dot" aria-hidden="true"/>NLP MASTER TRAINER &amp; MASTER COACH</motion.span>
-        <motion.h1 {...rise(.15)}><span>Overcome self-doubt.</span><span>Be the hero of your life.</span></motion.h1>
-        <motion.p {...rise(.28)}>I help Filipinos break free from self-doubt, fear and limiting beliefs — so they can build unshakable confidence and lead the life they were meant for.</motion.p>
-        <motion.div className="hero-actions" {...rise(.4)}>
-          <button className="btn white btn-shine" onClick={()=>onBook({kind:'clarity'})}>Book clarity session <ArrowUpRight size={16}/></button>
-          <button className="btn outline" onClick={()=>scrollToId('services')}>Explore programs</button>
-        </motion.div>
-        <motion.div className="hero-trust" {...rise(.5)}>
-          <span className="hero-trust-label"><b>4x</b> Board certified</span>
-          <span className="hero-trust-logos">{certifications.map(c=><img key={c.abbr} src={'/assets/'+logoSrc[c.abbr]} alt={c.abbr} loading="lazy"/>)}</span>
-        </motion.div>
-        <motion.a className="hero-card" href="#events" onClick={e=>{e.preventDefault();scrollToId('events')}} {...rise(.6)}>
-          <span className="hero-card-img" style={{backgroundImage:`url(${heroCard.image})`}} role="img" aria-label={heroCard.title}/>
-          <span className="hero-card-txt"><span className="hero-card-label"><i/>NEXT EVENT</span><strong>{heroCard.title}</strong><em>{heroCard.sub}</em></span>
-          <span className="hero-card-go" aria-hidden="true"><ArrowUpRight size={18}/></span>
-        </motion.a>
+        <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[0.2,0.7,0.2,1]}}><span>Overcome self-doubt.</span><span>Be the hero of your life.</span></motion.h1>
+        <motion.p initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>Dr. June Acebedo — NLP Master Trainer &amp; Master Coach</motion.p>
+        <motion.button className="btn white" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.35}} onClick={()=>onBook({kind:'clarity'})}>Book clarity session</motion.button>
       </div>
-      <div className="hero-visual">
-        <motion.div className="hero-frame" initial={{opacity:0,y:40,scale:.96}} animate={{opacity:1,y:0,scale:1}} transition={{duration:1,delay:.2,ease}} style={{rotateX:rotX,rotateY:rotY}}>
-          <div className="hero-frame-bg" aria-hidden="true"><i className="ring ring-1"/><i className="ring ring-2"/></div>
-          <img className="hero-portrait" src={PORTRAIT_HERO} alt="Dr. June Acebedo, NLP Master Trainer and Master Coach" decoding="async"/>
-          <div className="hero-frame-fade" aria-hidden="true"/>
-        </motion.div>
-        <motion.div className="hero-chip hero-chip--a" initial={{opacity:0,x:-24}} animate={{opacity:1,x:0}} transition={{delay:.85,duration:.7,ease}}>
-          <span className="hero-chip-ic">★</span><span>First Filipino<br/><b>NLP Master Trainer</b></span>
-        </motion.div>
-        <motion.div className="hero-chip hero-chip--b" initial={{opacity:0,x:24}} animate={{opacity:1,x:0}} transition={{delay:1,duration:.7,ease}}>
-          <span className="hero-chip-ic">4x</span><span>Board<br/><b>Certified</b></span>
-        </motion.div>
-      </div>
+      <motion.a className="hero-card" href="#events" onClick={e=>{e.preventDefault();scrollToId('events')}} initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{delay:.45}}>
+        <span className="hero-card-label"><i/>NEXT EVENT</span>
+        <div className="hero-card-img" style={{backgroundImage:`url(${heroCard.image})`}}><span>{heroCard.title}</span><em>{heroCard.sub}</em></div>
+      </motion.a>
     </div>
   </section>;
 }
