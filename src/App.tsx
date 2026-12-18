@@ -10,12 +10,14 @@ import ContactPage from './components/ContactPage';
 import {Modal, type ModalState, scrollToId} from './components/ui';
 import {usePath, goSection, takeScroll} from './router';
 import {CalendarDays} from 'lucide-react';
+import {ScrollProgress, Ticker, useAutoReveal} from './components/Motion';
 import {bookingUrl} from './data/juneAcebedoData';
 
 export default function App(){
   const [modal,setModal]=useState<ModalState>(null);
   const book=(s:ModalState)=>{ if(s&&s.kind==='clarity'){ window.open(bookingUrl,'_blank','noopener'); return; } setModal(s); };
   const path=usePath();
+  useAutoReveal(path);
   const clean=path.replace(/\/+$/,'');
   const about=clean==='/about';const services=clean==='/services';const blog=clean==='/blog'||clean.startsWith('/blog/');const contact=clean==='/contact';const sub=about||services||blog||contact;
   const postSlug=clean.startsWith('/blog/')?clean.slice(6):null;
@@ -30,8 +32,9 @@ export default function App(){
     if(id){[60,400,900,1500,2200].forEach(t=>setTimeout(()=>scrollToId(id,true),t));if(document.readyState!=='complete')window.addEventListener('load',()=>setTimeout(()=>scrollToId(id,true),50),{once:true});}
   },[sub,view,path]);
   return <>
+    <ScrollProgress/>
     <Nav page={view} onBook={()=>book({kind:'clarity'})} onInquire={name=>setModal({kind:'program',name})}/>
-    <motion.div key={clean||'home'} initial={{opacity:0}} animate={{opacity:1}} transition={{duration:.3}}>
+    <motion.div key={clean||'home'} className="page-enter" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{duration:.5,ease:[0.2,0.7,0.2,1]}}>
     {about
       ? <AboutPage onBook={book}/>
       : services ? <ServicesPage onBook={book}/>
@@ -39,6 +42,7 @@ export default function App(){
       : contact ? <ContactPage onBook={book}/>
       : <main>
           <Hero onBook={book}/>
+          <Ticker items={['Mindset','Self-Mastery','Leadership','Career & Business','Relationships','Emotional Freedom','Fulfillment']}/>
           <FeaturedCarousel onInquire={name=>setModal({kind:'program',name})}/>
           <PortraitBanner/>
           <PillarSplit/>
