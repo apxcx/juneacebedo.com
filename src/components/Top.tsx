@@ -34,23 +34,20 @@ export function Hero({onBook}:{onBook:P}){
 export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
   const ref=useRef<HTMLDivElement>(null);
   const [page,setPage]=useState(0);
-  const pages=3;
-  const goTo=(p:number)=>{const el=ref.current;if(!el)return;el.scrollTo({left:Math.max(0,Math.min(p,pages-1))*el.scrollWidth/pages,behavior:'smooth'})};
-  useEffect(()=>{
+  const slideCount=featured.length;
+  const goTo=(next:number)=>{
     const el=ref.current; if(!el) return;
-    const onScroll=()=>{const max=el.scrollWidth-el.clientWidth; setPage(max>0?Math.round((el.scrollLeft/max)*(pages-1)):0)};
-    el.addEventListener('scroll',onScroll,{passive:true}); onScroll();
-    return ()=>el.removeEventListener('scroll',onScroll);
-  },[]);
+    const index=(next+slideCount)%slideCount;
+    const card=el.children[index] as HTMLElement | undefined;
+    if(!card) return;
+    el.scrollTo({left:card.offsetLeft-el.offsetLeft,behavior:'smooth'});
+    setPage(index);
+  };
   useEffect(()=>{
-    if(reduced()) return; let hover=false;
-    const el=ref.current; if(!el) return;
-    const enter=()=>hover=true, leave=()=>hover=false;
-    el.addEventListener('pointerenter',enter); el.addEventListener('pointerleave',leave);
-    const t=setInterval(()=>{ if(hover||document.hidden) return; const max=el.scrollWidth-el.clientWidth; if(max<=0) return; const atEnd=el.scrollLeft>=max-4; el.scrollTo({left:atEnd?0:el.scrollLeft+el.scrollWidth/pages,behavior:'smooth'}); },5200);
-    return ()=>{clearInterval(t); el.removeEventListener('pointerenter',enter); el.removeEventListener('pointerleave',leave)};
-  },[]);
-  const scroll=(dir:number)=>{const el=ref.current;if(!el)return;el.scrollBy({left:dir*(el.clientWidth*.55),behavior:'smooth'})};
+    if(reduced()) return;
+    const t=setInterval(()=>goTo(page+1),5200);
+    return ()=>clearInterval(t);
+  },[page]);
   return <section className="dark-section featured" id="services">
     <MotionBg variant="banner" className="featured-motion" opacity={.55}/>
     <div className="featured-grid">
@@ -66,12 +63,12 @@ export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
         </div>
       </Reveal>
       <div className="featured-main">
-        <Reveal className="sec-head dark"><div className="sec-head-txt"><h2>Start your transformation</h2><button type="button" className="sec-sub" onClick={()=>navigate('/services')}>Choose your next step <ArrowRight size={14}/></button></div><Arrows onPrev={()=>scroll(-1)} onNext={()=>scroll(1)}/></Reveal>
-        <div className="f-row" ref={ref}>
+        <Reveal className="sec-head dark"><div className="sec-head-txt"><h2>Start your transformation</h2><button type="button" className="sec-sub" onClick={()=>navigate('/services')}>Choose your next step <ArrowRight size={14}/></button></div><Arrows onPrev={()=>goTo(page-1)} onNext={()=>goTo(page+1)}/></Reveal>
+        <div className="f-row" ref={ref} onWheel={e=>e.preventDefault()}>
           {featured.map((f,i)=><Reveal key={f.title} delay={i*.07} className="f-card"><Tilt max={6} className="f-tilt"><button className="f-card-img" style={{backgroundImage:`url(${f.image})`}} onClick={()=>onInquire(f.cta)} aria-label={f.title}>
             <span className="f-card-shade"/><span className="f-card-txt"><small>DR. JUNE ACEBEDO</small><strong>{f.title}</strong><em>{f.sub}</em><span className="f-card-go">Explore <ArrowRight size={14}/></span></span></button></Tilt></Reveal>)}
         </div>
-        <div className="dots" role="tablist" aria-label="Carousel pages">{Array.from({length:pages}).map((_,i)=><button key={i} role="tab" aria-selected={i===page} aria-label={'Go to page '+(i+1)} className={i===page?'on':''} onClick={()=>goTo(i)}/>)}</div>
+        <div className="dots" role="tablist" aria-label="Carousel slides">{featured.map((_,i)=><button key={i} role="tab" aria-selected={i===page} aria-label={'Go to slide '+(i+1)} className={i===page?'on':''} onClick={()=>goTo(i)}/>)}</div>
       </div>
     </div>
   </section>;

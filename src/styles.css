@@ -1060,7 +1060,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .svc-hero .svc-portrait,.blog-hero .blog-hero-photo,.contact-hero .contact-portrait{display:none}
 .svc-hero .about-copy,.blog-hero .about-copy,.contact-hero .about-copy{max-width:760px}
 /* Shared inner-page container and hero rhythm */
-:root{--page-max:1600px}
+:root{--page-max:1500px}
 .svc-page .about-hero-in,.blog-page .about-hero-in,.contact-page .about-hero-in,
 .svc-page .svc-list,.blog-page .blog-list,.contact-page .contact-main{width:100%;max-width:var(--page-max)}
 .svc-page .about-hero,.blog-page .about-hero,.contact-page .about-hero{min-height:620px;display:flex;align-items:center;padding-top:64px;padding-bottom:64px}
@@ -1077,7 +1077,7 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 /* =====================================================================
    v7 — 1600px editorial layout, motion system, editorial hero
    ===================================================================== */
-:root{--page-max:1600px;--ease:cubic-bezier(.2,.7,.2,1)}
+:root{--page-max:1500px;--ease:cubic-bezier(.2,.7,.2,1)}
 
 /* nav aligned to the 1600px container */
 .nav{padding:0 max(28px, calc((100% - var(--page-max)) / 2))}
@@ -1228,3 +1228,12 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .pb-photo:after{
   background:linear-gradient(90deg,#07295ae8 18%,#07295a99 58%,#07295a33 100%)!important;
 }
+
+
+/* Carousel controls: advance exactly one card and prevent cursor scrolling. */
+.f-row{overflow-x:hidden;scroll-snap-type:none;overscroll-behavior:none;cursor:default}
+.f-row .f-card{scroll-snap-align:none}
+
+/* Keep the portrait at a waist-level crop on larger screens. */
+@media(min-width:901px){.hero-subject{height:118%;bottom:-18%}}
+@media(max-width:900px){.hero-subject{height:62%;bottom:10px}}
