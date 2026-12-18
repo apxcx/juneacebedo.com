@@ -1235,5 +1235,29 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 .f-row .f-card{scroll-snap-align:none}
 
 /* Keep the portrait at a waist-level crop on larger screens. */
-@media(min-width:901px){.hero-subject{height:118%;bottom:-18%}}
-@media(max-width:900px){.hero-subject{height:62%;bottom:10px}}
+@media(min-width:901px){.hero-subject{height:136%;bottom:-36%}}
+@media(max-width:900px){.hero-subject{height:70%;bottom:-6px}}
+
+
+/* Expert Guidance: denser editorial layout with larger type and less empty space. */
+@media(min-width:901px){
+  .coaching{padding:82px var(--pad) 86px}
+  .coach-head{grid-template-columns:minmax(250px,.62fr) minmax(0,1.8fr);gap:26px;margin-bottom:28px}
+  .badge{font-size:19px;padding:24px 20px;border-radius:16px}
+  .coach-head h2{font-size:clamp(48px,5.2vw,78px);line-height:.96}
+  .coach-split{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:30px}
+  .mini-stats{gap:12px;margin-bottom:16px}
+  .mini-stats b{font-size:34px}
+  .coach-copy p{max-width:600px;font-size:17px;line-height:1.5;margin-bottom:20px}
+  .coach-photo{height:390px}
+}
+@media(max-width:900px){
+  .coaching{padding-top:72px;padding-bottom:76px}
+  .coach-head{gap:20px;margin-bottom:28px}
+  .coach-head h2{font-size:clamp(38px,9vw,58px)}
+}
+
+@media(max-width:600px){
+  /* Keep the face clear of the CTA while showing only the chest-level crop. */
+  .hero-subject{height:100%;top:190px;bottom:auto}
+}

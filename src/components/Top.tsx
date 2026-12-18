@@ -34,7 +34,23 @@ export function Hero({onBook}:{onBook:P}){
 export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
   const ref=useRef<HTMLDivElement>(null);
   const [page,setPage]=useState(0);
-  const slideCount=featured.length;
+  const [slideCount,setSlideCount]=useState(featured.length);
+  useEffect(()=>{
+    const el=ref.current; if(!el) return;
+    const update=()=>{
+      const first=el.children[0] as HTMLElement | undefined;
+      const second=el.children[1] as HTMLElement | undefined;
+      if(!first) return;
+      const step=second ? second.offsetLeft-first.offsetLeft : first.getBoundingClientRect().width;
+      const visible=Math.max(1,Math.round((el.clientWidth+14)/Math.max(step,1)));
+      const count=Math.max(1,featured.length-visible+1);
+      setSlideCount(count);
+      setPage(v=>Math.min(v,count-1));
+    };
+    update();
+    const ro=new ResizeObserver(update); ro.observe(el);
+    return ()=>ro.disconnect();
+  },[]);
   const goTo=(next:number)=>{
     const el=ref.current; if(!el) return;
     const index=(next+slideCount)%slideCount;
@@ -68,7 +84,7 @@ export function FeaturedCarousel({onInquire}:{onInquire:(name:string)=>void}){
           {featured.map((f,i)=><Reveal key={f.title} delay={i*.07} className="f-card"><Tilt max={6} className="f-tilt"><button className="f-card-img" style={{backgroundImage:`url(${f.image})`}} onClick={()=>onInquire(f.cta)} aria-label={f.title}>
             <span className="f-card-shade"/><span className="f-card-txt"><small>DR. JUNE ACEBEDO</small><strong>{f.title}</strong><em>{f.sub}</em><span className="f-card-go">Explore <ArrowRight size={14}/></span></span></button></Tilt></Reveal>)}
         </div>
-        <div className="dots" role="tablist" aria-label="Carousel slides">{featured.map((_,i)=><button key={i} role="tab" aria-selected={i===page} aria-label={'Go to slide '+(i+1)} className={i===page?'on':''} onClick={()=>goTo(i)}/>)}</div>
+        <div className="dots" role="tablist" aria-label="Carousel slides">{Array.from({length:slideCount}).map((_,i)=><button key={i} role="tab" aria-selected={i===page} aria-label={'Go to slide '+(i+1)} className={i===page?'on':''} onClick={()=>goTo(i)}/>)}</div>
       </div>
     </div>
   </section>;
